@@ -3599,7 +3599,7 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | index/csi_399989-all.json | 422143 | d3ff446bbb00e80f2d0375b971f1002c4967bfc772279de7c0d7578e0347e002 | `large-json/index/csi_399989-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/csi_399991-all.json | 431224 | 8b94e54a62ce6b5a5469b5a07f663985855dd5f2a50566e8d4c1c35a1cdb1afd | `large-json/index/csi_399991-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/csi_399994-all.json | 421849 | 64c1a1637466247f86c6d453068a05bb411fa1a6a10ce927bb8d33b79dd2aaa5 | `large-json/index/csi_399994-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
-| index/csi_399995-all.json | 412435 | 9cfc7d9ba4f186bf8cb93df7f02da8e056e5a5e9dbfd2b14d7d5b7fd1b4034cc | `large-json/index/csi_399995-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
+| index/csi_399995-all.json | 412435 | c3b3e9cce3e782a271c080f3cca885c355b5555d5a7eee401ac5abbd610142e5 | `large-json/index/csi_399995-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/csi_399996-all.json | 425215 | b5c05004c3c10c5554633b958a2456f5ed38e3f80e90ef15b9afa42bd6b1e4d9 | `large-json/index/csi_399996-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/csi_399998-all.json | 409896 | 2e4b6ff2e78c3d86a85d9d8aa26d8936c14935b5fe2cbe77ab82de8e148489ce | `large-json/index/csi_399998-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/csi_930050-all.json | 431739 | 85ac80d24d9c30ac1e5924aa08ba2ff2a5f4920eaf8c8cad5460bf97cbc4dced | `large-json/index/csi_930050-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
@@ -3623,7 +3623,7 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | index/csi_970070-all.json | 76722 | ba1ff3190b424381a01f643bebb98af606b47258792065963c6a8a9d5dddce1b | `large-json/index/csi_970070-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/csi_H11059-all.json | 522803 | 20df95d4e0984b303132080bd651804baaef43ac565c2c2f50632633aae258c4 | `large-json/index/csi_H11059-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/csi_H30199-all.json | 506689 | 4053441ccb0018ee344a8e0e10f5d5b8da16cb43e89318a2f80c9d2c00433dc1 | `large-json/index/csi_H30199-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
-| index/csi_H30535-all.json | 486559 | b9370d6e7317551c599aed042b4b77daf0caf1758adc3261a4f19c417008f5d2 | `large-json/index/csi_H30535-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
+| index/csi_H30535-all.json | 486559 | 5c80a01422fedccc0e79273da4f60297cf25cb822cfe20e17f5e89f0abf289b0 | `large-json/index/csi_H30535-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/csi_H30590-all.json | 502340 | 321760e57980cc6c9a6d91c3ab376803a9f7d3584951a6da494e0a66eb39e2bc | `large-json/index/csi_H30590-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/csi_div-all.json | 574442 | 5680a22f3fc82fde064e4abdacc1c8497961c69d8d9ecea2e4031c862fdfd865 | `large-json/index/csi_div-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/cyb-all.json | 766487 | c47906cd9cd9444c4c3f476ebaaffb3ab46d84306acdceb78e985098c5902f32 | `large-json/index/cyb-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
@@ -3654,7 +3654,7 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | index/hk_hsmogi-all.json | 429032 | 281871344776fc566c7cf845d341c82631275f51316910977597989f1fc7d332 | `large-json/index/hk_hsmogi-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/hk_hsmpi-all.json | 421622 | 05d32aa2293056fdc7ee005667b4def4c8b66588bc4f7c0ca5d7838dbc474f13 | `large-json/index/hk_hsmpi-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/hs300-all.json | 892615 | 6fb09f0720e929cd3d612b6445047d65ab42741b8d7af68394d1ce3fd9d639dc | `large-json/index/hs300-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
-| index/hscei-all.json | 526464 | 3ab8577f44a4074cc69443d76d9f474ed031c2c3d731795a262409f8a94cae2b | `large-json/index/hscei-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
+| index/hscei-all.json | 526464 | 21e82db2212e498a2224f11a2dc82e53f379b5240b6b1fead394eaa354a9f9f9 | `large-json/index/hscei-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/hsi-all.json | 552277 | 4c8d84f46f7caa02877319cda512b31b5b9601ad8092d6b20e020725ac86e5ce | `large-json/index/hsi-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/hstech-all.json | 247156 | 7a3fccdff8b79de5073fed0c72bafbca6498fbbcb02f137864d254bb1fd2c878 | `large-json/index/hstech-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/kc50-all.json | 327730 | 1b3ccc79fd55991b384e7c5feea2a547db4c2b5079e95a7713aded6dfb798be8 | `large-json/index/kc50-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
@@ -3673,7 +3673,7 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | index/sw_801010-all.json | 632826 | 00553ae900e14d74f001dab513ecd2b0574775e87debde30974eb9aeb12524a2 | `large-json/index/sw_801010-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801030-all.json | 656694 | 16f3066b485d0294044466316c781abcb5890f6c580008ac3b11ddc64a33820e | `large-json/index/sw_801030-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801040-all.json | 633677 | f93cf8cb6ad0cacd3ced8ce79cf80c8a820ffa68e1aab0c54607083c33a5dc9b | `large-json/index/sw_801040-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
-| index/sw_801050-all.json | 650743 | d0ab072232caa281bd543c6fe86a042de93cd84c685f3035c1cb67353da2c681 | `large-json/index/sw_801050-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
+| index/sw_801050-all.json | 650743 | 02420fec119fd2cef912c70b832eba364a88e73f4c19aad265f2727ca9627489 | `large-json/index/sw_801050-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801080-all.json | 638760 | 8119d83d7254f507b0fcb323c53b2f626c61330d746f484f9942cbf0172b5739 | `large-json/index/sw_801080-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801110-all.json | 638966 | 546731e827837f44fe4d66b9c89978155cfb69b960287754131793e6362cedaf | `large-json/index/sw_801110-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801120-all.json | 662320 | ed2057526f02aa252a4050fd2c0514a2dc9c12caf4ca3a9233d696ede2391328 | `large-json/index/sw_801120-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
@@ -3729,7 +3729,7 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | index/thsc_309068-all.json | 149576 | 126f18ef4c5c660c5ed413f0441befc5d7f9bbd0b66db62cd25d8645bec616e6 | `large-json/index/thsc_309068-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/thsc_309113-all.json | 121541 | fc279845b2ce7d230f2ebe5ce286aa2cb2970611976ba76432e03eb1511d129d | `large-json/index/thsc_309113-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/thsc_309115-all.json | 123080 | 7091e46a3a9ac23b607a4c0bc6aa0fd36d3c4a13362bd77cd09e3d634178550d | `large-json/index/thsc_309115-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
-| index/thsc_309119-all.json | 118700 | 83d62e175ec52ea226a03069bc0a4b7dfd208352bc00814dd0eac7efed1e8d6b | `large-json/index/thsc_309119-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
+| index/thsc_309119-all.json | 118700 | 3ad6713861f4af48d432eb5bfe607acc945d8bfb9f06cf9ad65252f4307cfbcb | `large-json/index/thsc_309119-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/thsc_309128-all.json | 109024 | edf6ccf7385ea29a328b657c0022d2aae154e81b4850fd3ab171aa82e3e620a5 | `large-json/index/thsc_309128-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/us_dji-all.json | 758795 | e6924fdd5ca6f36d7541aaa4cba2c8878c6263cb16567796c7c8796ef82d7e0d | `large-json/index/us_dji-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/us_ixic-all.json | 759534 | a89572975a92f16a56fefee2f8378ae21a69daea634fcd90ea4af6df8a3075df | `large-json/index/us_ixic-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
