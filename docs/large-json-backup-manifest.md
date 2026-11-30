@@ -3681,7 +3681,7 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | index/sw_801140-all.json | 662898 | 25d3240073313846f0c7b5ca571a72a14830941185670a3adfc04d5d342e1475 | `large-json/index/sw_801140-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801150-all.json | 675823 | 4b3991ce6c74cc0e56880755ff80f803e0f3939088eff87e02f8afaccd7466e1 | `large-json/index/sw_801150-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801160-all.json | 640907 | 40dc6feb33f0d6f4f16ec3561c0dadf19c9c2570306a0072e38d60f73081d33f | `large-json/index/sw_801160-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
-| index/sw_801170-all.json | 626961 | b66e36c4228e8e485d4e5024c80b528ca071143761e0f9d2872c42de246a8ec3 | `large-json/index/sw_801170-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
+| index/sw_801170-all.json | 626961 | 13849a80c7e50ce29666401cf3a87cdde4c6fdb2304513d1094ea0a0195e5430 | `large-json/index/sw_801170-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801180-all.json | 626363 | 727354535eaae3823b1600540b44ca0bbe7a3dab07cd13e10e6b5ef3aa8c678d | `large-json/index/sw_801180-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801200-all.json | 653184 | 6cb9e87926b3f0929ff2a1958317dde7d9cb5f7dfcd6713cb60bc5e2c4ab2e4f | `large-json/index/sw_801200-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
 | index/sw_801210-all.json | 639183 | 9cb78980220e0b921831428ecd7d80836a34cccbb5500a7e05dcd1d2c93d8ec2 | `large-json/index/sw_801210-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-01 |
