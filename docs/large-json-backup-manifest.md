@@ -3733,10 +3733,10 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | index/thsc_309115-all.json | 123214 | 6e11d36d95016c287e4c3747f5c5dc627403f8a2b8f20e72c10ad91b8a70a94b | `large-json/index/thsc_309115-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
 | index/thsc_309119-all.json | 118825 | 7e3573da69fc7df0dd5834f3018236fe288b08d7509718232e0ba38361105bd1 | `large-json/index/thsc_309119-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
 | index/thsc_309128-all.json | 109146 | 8978125b9f8c7870141ab12e4c96b6baee4c709d151813d32b837ae790d40d2a | `large-json/index/thsc_309128-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
-| index/us_dji-all.json | 758933 | e7fe85b256a8407e3324e1dc8686b0abe84eccbe27258b3d76ee38736d33d95c | `large-json/index/us_dji-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
-| index/us_ixic-all.json | 759655 | 199283a40f7be6e83f9d55705f34d30e7b2b9cee938dd79660c34ff7fd9cb007 | `large-json/index/us_ixic-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
-| index/us_ndx-all.json | 565894 | dff7c03681f6838db157dd7cbeacf3bca18d326b11cd73acab6eeadcf69d3c2a | `large-json/index/us_ndx-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
-| index/us_spx-all.json | 743728 | 392958273157b46357c69b7305c7eb9ee646f9821086dc5ac43e594091ea288b | `large-json/index/us_spx-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
+| index/us_dji-all.json | 759072 | 85d06e2268f03124a682e73baad224aba66d8858b5ff89a36df33d5fdf8ccc52 | `large-json/index/us_dji-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
+| index/us_ixic-all.json | 759788 | e3c2784d79f3c1ef8bde0207f6e83813d3877162d78ddf3075844ff727412ded | `large-json/index/us_ixic-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
+| index/us_ndx-all.json | 566032 | 28d80cb60bc5b84015bcc2f80fa6e320e069f2fae5752d9b552b8a32cae5e19a | `large-json/index/us_ndx-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
+| index/us_spx-all.json | 743860 | 8de9c53992b40962c1df1d474266c262d3d1b2668dc129cfa724acb3202c247a | `large-json/index/us_spx-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
 | lab/lab_backtest.json | 65502 | 9ef14cbc246c01f12a12e17787acdf29ed2b82c10a8336417ee36df852d4eaac | `large-json/lab/lab_backtest.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
 | lab/lab_backtest_bj50.json | 26209 | 5f28041c4ab3e2382ab690107cad805e39c1f58ea190e3c14cc28a7e9af2786c | `large-json/lab/lab_backtest_bj50.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
 | lab/lab_backtest_csi1000.json | 26486 | 732637168d883ed1ca7ab52473f0c2f7ae4197ac5e3b637a8655fb4d0f7d2a93 | `large-json/lab/lab_backtest_csi1000.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-02 |
