@@ -3,25 +3,25 @@
   "target_type": "index",
   "target_name": "上证50",
   "alert": {
-    "date": "20261130",
+    "date": "20261201",
     "target_id": "sz50",
     "target_type": "index",
-    "high": 47.54,
-    "low": 43.24,
+    "high": 39.86,
+    "low": 51.03,
     "high_level": "中性",
     "low_level": "中性",
     "dims": {
-      "H1": 73.02,
-      "H2": 22.62,
+      "H1": 51.07,
+      "H2": 20.24,
       "H3": 50.42,
-      "H4": 22.62,
+      "H4": 20.24,
       "H5": 49.58,
       "H6": 45.21,
       "H7": null,
       "H8": null,
-      "L1": 26.98,
+      "L1": 48.93,
       "L2": 30.42,
-      "L3": 77.38,
+      "L3": 79.76,
       "L4": null,
       "L5": null,
       "L6": 48.75,
@@ -46,21 +46,21 @@
     },
     "position": {
       "hands": 3,
-      "volatility": 1.41,
+      "volatility": 1.39,
       "label": "3手",
       "detail": {
-        "opp": 43.24,
-        "ma60_ratio": 1.013,
+        "opp": 51.03,
+        "ma60_ratio": 1.0103,
         "trend": 70.0,
-        "macd_hist": 17.9513,
+        "macd_hist": 20.735,
         "mom": 100.0,
         "vol": 100.0,
-        "volatility": 1.41,
+        "volatility": 1.39,
         "amt_pct": null,
         "liq": 50.0,
-        "drawdown": -9.75,
+        "drawdown": -10.04,
         "draw": 50.0,
-        "score": 66.63,
+        "score": 69.36,
         "regime": "range",
         "regime_th": {
           "opp_low": 35.0,
@@ -77,10 +77,10 @@
         {
           "k": "H1",
           "name": "情绪过热",
-          "score": 73.02,
+          "score": 51.07,
           "weight": 0.26,
-          "contribution": 18.99,
-          "hit": true,
+          "contribution": 13.28,
+          "hit": false,
           "direction": "high"
         },
         {
@@ -95,9 +95,9 @@
         {
           "k": "H4",
           "name": "位置偏高",
-          "score": 22.62,
+          "score": 20.24,
           "weight": 0.2,
-          "contribution": 4.52,
+          "contribution": 4.05,
           "hit": false,
           "direction": "high"
         },
@@ -122,9 +122,9 @@
         {
           "k": "H2",
           "name": "量价背离",
-          "score": 22.62,
+          "score": 20.24,
           "weight": 0.08,
-          "contribution": 1.81,
+          "contribution": 1.62,
           "hit": false,
           "direction": "high"
         }
@@ -133,10 +133,19 @@
         {
           "k": "L3",
           "name": "位置偏低",
-          "score": 77.38,
+          "score": 79.76,
           "weight": 0.15,
-          "contribution": 11.61,
+          "contribution": 11.96,
           "hit": true,
+          "direction": "low"
+        },
+        {
+          "k": "L1",
+          "name": "情绪冰点",
+          "score": 48.93,
+          "weight": 0.2,
+          "contribution": 9.79,
+          "hit": false,
           "direction": "low"
         },
         {
@@ -145,15 +154,6 @@
           "score": 30.42,
           "weight": 0.18,
           "contribution": 5.48,
-          "hit": false,
-          "direction": "low"
-        },
-        {
-          "k": "L1",
-          "name": "情绪冰点",
-          "score": 26.98,
-          "weight": 0.2,
-          "contribution": 5.4,
           "hit": false,
           "direction": "low"
         },
@@ -173,17 +173,17 @@
         {
           "k": "H1",
           "name": "情绪过热",
-          "value": 73.02,
+          "value": 51.07,
           "threshold": 60,
           "unit": "分",
           "desc": "情绪过热线(RSI或综合情绪分百分位)",
-          "hit": true,
-          "status": "命中"
+          "hit": false,
+          "status": "接近"
         },
         {
           "k": "H2",
           "name": "量价背离",
-          "value": 22.62,
+          "value": 20.24,
           "threshold": 60,
           "unit": "分",
           "desc": "量价背离(缩量上涨+高位)",
@@ -203,7 +203,7 @@
         {
           "k": "H4",
           "name": "位置偏高",
-          "value": 22.62,
+          "value": 20.24,
           "threshold": 60,
           "unit": "%",
           "desc": "1年位置分位",
@@ -255,7 +255,7 @@
         {
           "k": "L1",
           "name": "情绪冰点",
-          "value": 26.98,
+          "value": 48.93,
           "threshold": 60,
           "unit": "分",
           "desc": "情绪冰点(100-RSI百分位)",
@@ -275,7 +275,7 @@
         {
           "k": "L3",
           "name": "位置偏低",
-          "value": 77.38,
+          "value": 79.76,
           "threshold": 60,
           "unit": "%",
           "desc": "1年位置低位(100-分位)",
@@ -336,120 +336,114 @@
     },
     "history_analogy": {
       "high": {
-        "cur_date": "20261130",
+        "cur_date": "20261201",
         "top_n": 3,
         "matches": [
           {
-            "date": "20240830",
+            "date": "20260903",
             "jaccard": 1.0,
-            "cosine": 0.9988,
-            "combined": 0.9994,
+            "cosine": 0.9986,
+            "combined": 0.9993,
             "hit_overlap": [
-              "H1",
               "L3"
             ],
             "forward_returns": {
-              "ret_5d": -3.07,
-              "ret_10d": -5.54,
-              "ret_20d": 22.18
+              "ret_5d": -0.52,
+              "ret_10d": -2.58,
+              "ret_20d": -3.84
             }
           },
           {
-            "date": "20240815",
+            "date": "20240822",
             "jaccard": 1.0,
-            "cosine": 0.9983,
-            "combined": 0.9992,
+            "cosine": 0.9978,
+            "combined": 0.9989,
             "hit_overlap": [
-              "H1",
               "L3"
             ],
             "forward_returns": {
-              "ret_5d": 0.22,
-              "ret_10d": -0.78,
-              "ret_20d": -5.41
+              "ret_5d": -1.0,
+              "ret_10d": -2.82,
+              "ret_20d": -4.19
             }
           },
           {
-            "date": "20240731",
+            "date": "20260806",
             "jaccard": 1.0,
             "cosine": 0.9979,
             "combined": 0.9989,
             "hit_overlap": [
-              "H1",
               "L3"
             ],
             "forward_returns": {
-              "ret_5d": -2.57,
-              "ret_10d": -2.92,
-              "ret_20d": -1.65
+              "ret_5d": 0.27,
+              "ret_10d": -1.33,
+              "ret_20d": -0.02
             }
           }
         ],
         "window_days": 756,
         "stats": {
-          "avg_ret_5d": -1.81,
-          "avg_ret_10d": -3.08,
-          "avg_ret_20d": 5.04,
+          "avg_ret_5d": -0.42,
+          "avg_ret_10d": -2.24,
+          "avg_ret_20d": -2.68,
           "n_up_10d": 0,
           "n_down_10d": 3,
           "n_total_10d": 3
         }
       },
       "low": {
-        "cur_date": "20261130",
+        "cur_date": "20261201",
         "top_n": 3,
         "matches": [
           {
-            "date": "20240830",
+            "date": "20260903",
             "jaccard": 1.0,
-            "cosine": 0.9988,
-            "combined": 0.9994,
+            "cosine": 0.9986,
+            "combined": 0.9993,
             "hit_overlap": [
-              "H1",
               "L3"
             ],
             "forward_returns": {
-              "ret_5d": -3.07,
-              "ret_10d": -5.54,
-              "ret_20d": 22.18
+              "ret_5d": -0.52,
+              "ret_10d": -2.58,
+              "ret_20d": -3.84
             }
           },
           {
-            "date": "20240815",
+            "date": "20240822",
             "jaccard": 1.0,
-            "cosine": 0.9983,
-            "combined": 0.9992,
+            "cosine": 0.9978,
+            "combined": 0.9989,
             "hit_overlap": [
-              "H1",
               "L3"
             ],
             "forward_returns": {
-              "ret_5d": 0.22,
-              "ret_10d": -0.78,
-              "ret_20d": -5.41
+              "ret_5d": -1.0,
+              "ret_10d": -2.82,
+              "ret_20d": -4.19
             }
           },
           {
-            "date": "20240731",
+            "date": "20260806",
             "jaccard": 1.0,
             "cosine": 0.9979,
             "combined": 0.9989,
             "hit_overlap": [
-              "H1",
               "L3"
             ],
             "forward_returns": {
-              "ret_5d": -2.57,
-              "ret_10d": -2.92,
-              "ret_20d": -1.65
+              "ret_5d": 0.27,
+              "ret_10d": -1.33,
+              "ret_20d": -0.02
             }
           }
         ],
         "window_days": 756,
         "stats": {
-          "avg_ret_5d": -1.81,
-          "avg_ret_10d": -3.08,
-          "avg_ret_20d": 5.04,
+          "avg_ret_5d": -0.42,
+          "avg_ret_10d": -2.24,
+          "avg_ret_20d": -2.68,
           "n_up_10d": 0,
           "n_down_10d": 3,
           "n_total_10d": 3
@@ -457,7 +451,7 @@
       }
     },
     "human_text": {
-      "high": "高位预警指标处于中性区间,暂无明显过热信号,但 H1 情绪过热 有命中,整体加权后未达关注线",
+      "high": "高位预警指标处于中性区间,暂无明显过热信号",
       "low": "低位机会指标处于中性区间,暂无明显冰点信号,但 L3 位置偏低 有命中,整体加权后未达关注线"
     },
     "compliance_footer": "⚠️ 本分析基于历史数据统计,仅供学习参考,不构成投资建议或交易指令,市场有风险,决策需谨慎。历史类比仅作统计参考,不代表未来必然走势。",
