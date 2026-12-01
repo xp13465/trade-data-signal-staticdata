@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-30T22:55:00+08:00",
+ "generated_at": "2026-12-01T22:55:00+08:00",
  "source": {
   "db": "sim_trade.db",
   "db_exists": true,
@@ -19,11 +19,11 @@
    "buy_price": 0.757,
    "shares": 13200.0,
    "buy_cost": 10000.0,
-   "latest_price": 0.781,
-   "latest_date": "20261130",
-   "market_value": 10309.2,
-   "profit": 316.3,
-   "profit_pct": 3.16,
+   "latest_price": 0.769,
+   "latest_date": "20261201",
+   "market_value": 10150.8,
+   "profit": 157.9,
+   "profit_pct": 1.58,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": "f1269dc6ff6ffcdf1aa3486b2189c24b",
@@ -42,11 +42,11 @@
    "buy_price": 0.83,
    "shares": 12000.0,
    "buy_cost": 10000.0,
-   "latest_price": 0.965,
-   "latest_date": "20261130",
-   "market_value": 11580.0,
-   "profit": 1619.5,
-   "profit_pct": 16.2,
+   "latest_price": 0.932,
+   "latest_date": "20261201",
+   "market_value": 11184.0,
+   "profit": 1223.5,
+   "profit_pct": 12.23,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": null,
@@ -65,11 +65,11 @@
    "buy_price": 2.055,
    "shares": 4800.0,
    "buy_cost": 10000.0,
-   "latest_price": 2.096,
-   "latest_date": "20261130",
-   "market_value": 10060.8,
-   "profit": 196.31,
-   "profit_pct": 1.96,
+   "latest_price": 2.111,
+   "latest_date": "20261201",
+   "market_value": 10132.8,
+   "profit": 268.31,
+   "profit_pct": 2.68,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": null,
@@ -88,11 +88,11 @@
    "buy_price": 1.016,
    "shares": 9800.0,
    "buy_cost": 10000.0,
-   "latest_price": 1.09,
-   "latest_date": "20261130",
-   "market_value": 10682.0,
-   "profit": 724.7,
-   "profit_pct": 7.25,
+   "latest_price": 1.085,
+   "latest_date": "20261201",
+   "market_value": 10633.0,
+   "profit": 675.7,
+   "profit_pct": 6.76,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": null,
@@ -111,11 +111,11 @@
    "buy_price": 1.01,
    "shares": 9900.0,
    "buy_cost": 10000.0,
-   "latest_price": 1.077,
-   "latest_date": "20261130",
-   "market_value": 10662.3,
-   "profit": 662.8,
-   "profit_pct": 6.63,
+   "latest_price": 1.041,
+   "latest_date": "20261201",
+   "market_value": 10305.9,
+   "profit": 306.4,
+   "profit_pct": 3.06,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": null,
@@ -583,6 +583,86 @@
  },
  "runs": [
   {
+   "date": "20261201",
+   "stages": [
+    {
+     "stage": "signal",
+     "ran": true,
+     "inserted": 0,
+     "ignored": 0,
+     "stats": {
+      "date": "20261201",
+      "ignored": 0,
+      "inserted": 0,
+      "rows": 0,
+      "skipped": 0,
+      "stage": "signal",
+      "superseded": 0,
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-01T22:45:00+08:00"
+    },
+    {
+     "stage": "buy_fill",
+     "ran": true,
+     "inserted": 0,
+     "ignored": null,
+     "stats": {
+      "confirmed_existing": 0,
+      "date": "20261201",
+      "fill_failed": 0,
+      "fills": 0,
+      "orders": 0,
+      "signals": 0,
+      "skipped": 0,
+      "stage": "buy_fill",
+      "superseded": 0,
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-01T09:50:00+08:00"
+    },
+    {
+     "stage": "sell_order",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "date": "20261201",
+      "fills": 0,
+      "no_price": 0,
+      "orders": 0,
+      "positions": 0,
+      "skipped": 0,
+      "stage": "sell_order",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-01T14:55:00+08:00"
+    },
+    {
+     "stage": "settle",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "buy_backfill_failed": 0,
+      "buy_backfilled": 0,
+      "buy_confirmed": 0,
+      "date": "20261201",
+      "no_bar": 0,
+      "sell_settled": 0,
+      "skipped": 0,
+      "stage": "settle",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-01T22:50:00+08:00"
+    }
+   ]
+  },
+  {
    "date": "20261130",
    "stages": [
     {
@@ -733,82 +813,6 @@
      },
      "source": "event",
      "at": "2026-11-27T22:50:00+08:00"
-    }
-   ]
-  },
-  {
-   "date": "20261126",
-   "stages": [
-    {
-     "stage": "signal",
-     "ran": true,
-     "inserted": 1,
-     "ignored": 0,
-     "stats": {
-      "date": "20261126",
-      "ignored": 0,
-      "inserted": 1,
-      "rows": 1,
-      "skipped": 0,
-      "stage": "signal",
-      "superseded": 0
-     },
-     "source": "event",
-     "at": "2026-11-26T22:45:00+08:00"
-    },
-    {
-     "stage": "buy_fill",
-     "ran": true,
-     "inserted": 1,
-     "ignored": null,
-     "stats": {
-      "confirmed_existing": 0,
-      "date": "20261126",
-      "fill_failed": 1,
-      "fills": 0,
-      "orders": 1,
-      "signals": 1,
-      "skipped": 0,
-      "stage": "buy_fill",
-      "superseded": 0
-     },
-     "source": "event",
-     "at": "2026-11-26T09:50:00+08:00"
-    },
-    {
-     "stage": "sell_order",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "date": "20261126",
-      "fills": 0,
-      "no_price": 0,
-      "orders": 0,
-      "positions": 0,
-      "skipped": 0,
-      "stage": "sell_order"
-     },
-     "source": "event",
-     "at": "2026-11-26T14:55:00+08:00"
-    },
-    {
-     "stage": "settle",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "buy_backfill_failed": 0,
-      "buy_backfilled": 1,
-      "buy_confirmed": 0,
-      "date": "20261126",
-      "no_bar": 0,
-      "sell_settled": 0,
-      "skipped": 0,
-      "stage": "settle"
-     },
-     "source": "event",
-     "at": "2026-11-26T22:50:00+08:00"
     }
    ]
   }
