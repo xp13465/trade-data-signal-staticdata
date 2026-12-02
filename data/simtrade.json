@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-01T22:55:00+08:00",
+ "generated_at": "2026-12-02T22:55:00+08:00",
  "source": {
   "db": "sim_trade.db",
   "db_exists": true,
@@ -19,11 +19,11 @@
    "buy_price": 0.757,
    "shares": 13200.0,
    "buy_cost": 10000.0,
-   "latest_price": 0.769,
-   "latest_date": "20261201",
-   "market_value": 10150.8,
-   "profit": 157.9,
-   "profit_pct": 1.58,
+   "latest_price": 0.767,
+   "latest_date": "20261202",
+   "market_value": 10124.4,
+   "profit": 131.5,
+   "profit_pct": 1.31,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": "f1269dc6ff6ffcdf1aa3486b2189c24b",
@@ -42,11 +42,11 @@
    "buy_price": 0.83,
    "shares": 12000.0,
    "buy_cost": 10000.0,
-   "latest_price": 0.932,
-   "latest_date": "20261201",
-   "market_value": 11184.0,
-   "profit": 1223.5,
-   "profit_pct": 12.23,
+   "latest_price": 0.962,
+   "latest_date": "20261202",
+   "market_value": 11544.0,
+   "profit": 1583.5,
+   "profit_pct": 15.83,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": null,
@@ -65,11 +65,11 @@
    "buy_price": 2.055,
    "shares": 4800.0,
    "buy_cost": 10000.0,
-   "latest_price": 2.111,
-   "latest_date": "20261201",
-   "market_value": 10132.8,
-   "profit": 268.31,
-   "profit_pct": 2.68,
+   "latest_price": 2.097,
+   "latest_date": "20261202",
+   "market_value": 10065.6,
+   "profit": 201.11,
+   "profit_pct": 2.01,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": null,
@@ -88,11 +88,11 @@
    "buy_price": 1.016,
    "shares": 9800.0,
    "buy_cost": 10000.0,
-   "latest_price": 1.085,
-   "latest_date": "20261201",
-   "market_value": 10633.0,
-   "profit": 675.7,
-   "profit_pct": 6.76,
+   "latest_price": 1.088,
+   "latest_date": "20261202",
+   "market_value": 10662.4,
+   "profit": 705.1,
+   "profit_pct": 7.05,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": null,
@@ -111,11 +111,11 @@
    "buy_price": 1.01,
    "shares": 9900.0,
    "buy_cost": 10000.0,
-   "latest_price": 1.041,
-   "latest_date": "20261201",
-   "market_value": 10305.9,
-   "profit": 306.4,
-   "profit_pct": 3.06,
+   "latest_price": 1.05,
+   "latest_date": "20261202",
+   "market_value": 10395.0,
+   "profit": 395.5,
+   "profit_pct": 3.96,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": null,
@@ -353,6 +353,63 @@
  },
  "triggers": [
   {
+   "trigger_id": "1d2f801813bd2a0176ded02035c66960",
+   "schema_version": 1,
+   "strategy": "A",
+   "business_date": "20261202",
+   "stage": "signal",
+   "action": "freeze_signal",
+   "executor": "sim",
+   "signal_id": "5ae61831fd86f77c35569fdf6e822643",
+   "order_id": null,
+   "fill_id": null,
+   "etf_code": "159103",
+   "etf_name": "金融科技ETF汇添富",
+   "side": "buy",
+   "action_time": "2026-12-02T22:45:00+08:00",
+   "intended_at": "2026-12-02T22:45:00+08:00",
+   "triggered_at": "2026-12-02T22:45:00+08:00",
+   "finished_at": "2026-12-02T22:45:00+08:00",
+   "latency_ms": 0,
+   "delay_ms": 0,
+   "qty": null,
+   "qty_unit": "share",
+   "price_ref": 0.604,
+   "price_kind": "plan_prev_close",
+   "amount": 10000.0,
+   "status": "submitted",
+   "reason": "signal_frozen",
+   "error_detail": null,
+   "signal_source": "nextday_plan.json",
+   "signal_type": "buy_backup",
+   "track_score": 80.6,
+   "executor_order_id": null,
+   "executor_fill_id": null,
+   "client_status": null,
+   "reconcile_status": null,
+   "supersedes_trigger_id": null,
+   "note": null,
+   "created_at": "2026-12-02T22:45:00+08:00",
+   "decision": {
+    "decision_date": "20261201",
+    "fade_keyset_hash": "0ac81b6cdf368bb551165d2e8ec9e31a",
+    "fade_pass": 1,
+    "k_cap": 1,
+    "k_rank": 1,
+    "mode": "a9",
+    "plan_hash": "750fc4101b4dba48056361cf31c40544",
+    "plan_prev_close": 0.604,
+    "rule": "A/K1/top1",
+    "universe_pass": 1
+   },
+   "snapshot": {
+    "as_of": "2026-12-02T22:45:00+08:00",
+    "open_cost": 50000.0,
+    "open_positions": 5
+   },
+   "legacy": false
+  },
+  {
    "trigger_id": "f1269dc6ff6ffcdf1aa3486b2189c24b",
    "schema_version": 1,
    "strategy": "A",
@@ -411,16 +468,17 @@
   }
  ],
  "trigger_meta": {
-  "shown": 1,
-  "total": 1,
+  "shown": 2,
+  "total": 2,
   "limit": 200
  },
  "trigger_stats": {
   "by_status": {
-   "filled": 1
+   "filled": 1,
+   "submitted": 1
   },
   "by_executor": {
-   "sim": 1
+   "sim": 2
   }
  },
  "summary": {
@@ -429,8 +487,8 @@
    "capital_from": "signal",
    "include_marks": false,
    "n": 0,
-   "n_total_signals": 5,
-   "n_open": 5,
+   "n_total_signals": 6,
+   "n_open": 6,
    "marks": 0,
    "win_rate": 0.0,
    "avg_win": 0.0,
@@ -443,6 +501,19 @@
    "annualized_pct": 0.0,
    "span_days": 0,
    "recent_50": [
+    {
+     "signal_date": "20261202",
+     "exec_date": "20261203",
+     "etf_code": "159103",
+     "etf_name": "金融科技ETF汇添富",
+     "closed": false,
+     "profit_calc": null,
+     "profit_real": null,
+     "buy_price_raw": null,
+     "sell_price_raw": null,
+     "sell_kind": null,
+     "source": "log"
+    },
     {
      "signal_date": "20261127",
      "exec_date": "20261130",
@@ -502,8 +573,8 @@
    "capital_from": "signal",
    "include_marks": false,
    "n": 0,
-   "n_total_signals": 5,
-   "n_open": 5,
+   "n_total_signals": 6,
+   "n_open": 6,
    "marks": 0,
    "win_rate": 0.0,
    "avg_win": 0.0,
@@ -516,6 +587,19 @@
    "annualized_pct": 0.0,
    "span_days": 0,
    "recent_50": [
+    {
+     "signal_date": "20261202",
+     "exec_date": "20261203",
+     "etf_code": "159103",
+     "etf_name": "金融科技ETF汇添富",
+     "closed": false,
+     "profit_calc": null,
+     "profit_real": null,
+     "buy_price_raw": null,
+     "sell_price_raw": null,
+     "sell_kind": null,
+     "source": "log"
+    },
     {
      "signal_date": "20261127",
      "exec_date": "20261130",
@@ -571,10 +655,10 @@
    ]
   },
   "counts": {
-   "signals": 5,
+   "signals": 6,
    "closed": 0,
    "open": 5,
-   "no_fill": 0
+   "no_fill": 1
   }
  },
  "backfill": {
@@ -582,6 +666,86 @@
   "reason": "未配置回填对照库(--backfill-db)"
  },
  "runs": [
+  {
+   "date": "20261202",
+   "stages": [
+    {
+     "stage": "signal",
+     "ran": true,
+     "inserted": 1,
+     "ignored": 0,
+     "stats": {
+      "date": "20261202",
+      "ignored": 0,
+      "inserted": 1,
+      "rows": 1,
+      "skipped": 0,
+      "stage": "signal",
+      "superseded": 0,
+      "triggers": 1
+     },
+     "source": "event",
+     "at": "2026-12-02T22:45:00+08:00"
+    },
+    {
+     "stage": "buy_fill",
+     "ran": true,
+     "inserted": 0,
+     "ignored": null,
+     "stats": {
+      "confirmed_existing": 0,
+      "date": "20261202",
+      "fill_failed": 0,
+      "fills": 0,
+      "orders": 0,
+      "signals": 0,
+      "skipped": 0,
+      "stage": "buy_fill",
+      "superseded": 0,
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-02T09:50:00+08:00"
+    },
+    {
+     "stage": "sell_order",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "date": "20261202",
+      "fills": 0,
+      "no_price": 0,
+      "orders": 0,
+      "positions": 0,
+      "skipped": 0,
+      "stage": "sell_order",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-02T14:55:00+08:00"
+    },
+    {
+     "stage": "settle",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "buy_backfill_failed": 0,
+      "buy_backfilled": 0,
+      "buy_confirmed": 0,
+      "date": "20261202",
+      "no_bar": 0,
+      "sell_settled": 0,
+      "skipped": 0,
+      "stage": "settle",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-02T22:50:00+08:00"
+    }
+   ]
+  },
   {
    "date": "20261201",
    "stages": [
@@ -737,82 +901,6 @@
      },
      "source": "event",
      "at": "2026-11-30T22:50:00+08:00"
-    }
-   ]
-  },
-  {
-   "date": "20261127",
-   "stages": [
-    {
-     "stage": "signal",
-     "ran": true,
-     "inserted": 1,
-     "ignored": 0,
-     "stats": {
-      "date": "20261127",
-      "ignored": 0,
-      "inserted": 1,
-      "rows": 1,
-      "skipped": 0,
-      "stage": "signal",
-      "superseded": 0
-     },
-     "source": "event",
-     "at": "2026-11-27T22:45:00+08:00"
-    },
-    {
-     "stage": "buy_fill",
-     "ran": true,
-     "inserted": 1,
-     "ignored": null,
-     "stats": {
-      "confirmed_existing": 0,
-      "date": "20261127",
-      "fill_failed": 1,
-      "fills": 0,
-      "orders": 1,
-      "signals": 1,
-      "skipped": 0,
-      "stage": "buy_fill",
-      "superseded": 0
-     },
-     "source": "event",
-     "at": "2026-11-27T09:50:00+08:00"
-    },
-    {
-     "stage": "sell_order",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "date": "20261127",
-      "fills": 0,
-      "no_price": 0,
-      "orders": 0,
-      "positions": 0,
-      "skipped": 0,
-      "stage": "sell_order"
-     },
-     "source": "event",
-     "at": "2026-11-27T14:55:00+08:00"
-    },
-    {
-     "stage": "settle",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "buy_backfill_failed": 0,
-      "buy_backfilled": 1,
-      "buy_confirmed": 0,
-      "date": "20261127",
-      "no_bar": 0,
-      "sell_settled": 0,
-      "skipped": 0,
-      "stage": "settle"
-     },
-     "source": "event",
-     "at": "2026-11-27T22:50:00+08:00"
     }
    ]
   }
