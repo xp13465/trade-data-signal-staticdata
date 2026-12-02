@@ -3717,7 +3717,7 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | index/thsc_306380-all.json | 231425 | bfd51c25f870154760b72efdc455db8de60e2e870d051f393befe80ceec3bffc | `large-json/index/thsc_306380-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-03 |
 | index/thsc_307940-all.json | 144392 | 70b1cf3e78a945ca7e2b30ca32b4e2b16cc471bcd55d9e8953138667cee5b98d | `large-json/index/thsc_307940-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-03 |
 | index/thsc_308014-all.json | 176559 | a7faa60a1fee87f7ac7347c45820168467bf2ecea97b6a07c993845d5465a45f | `large-json/index/thsc_308014-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-03 |
-| index/thsc_308294-all.json | 165071 | ed4fd96a05ff9fce08510e765f3b39b0e10bed1ed4af6462cc7d2f50695d1aa3 | `large-json/index/thsc_308294-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-03 |
+| index/thsc_308294-all.json | 165071 | a178f951e2bcdd80fbbae4219a43b98136cfacf867c5f8c4e93945281d593dc2 | `large-json/index/thsc_308294-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-03 |
 | index/thsc_308300-all.json | 216518 | d96c44836760a7e720f58e974aa54e426c6a2e00e613d7e973350d2ac43fb264 | `large-json/index/thsc_308300-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-03 |
 | index/thsc_308491-all.json | 283193 | b37d2a3b8eeabafb023bbd0249479f450e3be7d1a1e8b751b8fa3aaa297aa0af | `large-json/index/thsc_308491-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-03 |
 | index/thsc_308700-all.json | 254545 | 2acb462f78c4cd4b13d7bbda8974d06a0ff1b6e80d1a02a437cfe11d1d1c4135 | `large-json/index/thsc_308700-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-03 |
