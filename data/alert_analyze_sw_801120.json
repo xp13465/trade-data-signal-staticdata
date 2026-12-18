@@ -3,25 +3,25 @@
   "target_type": "index",
   "target_name": "食品饮料",
   "alert": {
-    "date": "20261217",
+    "date": "20261218",
     "target_id": "sw_801120",
     "target_type": "index",
-    "high": 54.97,
-    "low": 38.44,
+    "high": 55.27,
+    "low": 41.49,
     "high_level": "中性",
     "low_level": "中性",
     "dims": {
-      "H1": 70.0,
-      "H2": 23.33,
+      "H1": 61.67,
+      "H2": null,
       "H3": 44.17,
-      "H4": 58.33,
+      "H4": 57.54,
       "H5": 49.58,
-      "H6": 52.29,
+      "H6": 52.5,
       "H7": null,
       "H8": null,
-      "L1": 30.0,
-      "L2": 40.0,
-      "L3": 41.67,
+      "L1": 38.33,
+      "L2": 40.42,
+      "L3": 42.46,
       "L4": null,
       "L5": null,
       "L6": 50.0,
@@ -32,9 +32,10 @@
       "target_id": "sw_801120",
       "target_type": "index",
       "min_dims": 4,
-      "available_high": 6,
+      "available_high": 5,
       "available_low": 4,
       "missing": [
+        "H2",
         "H7",
         "H8",
         "L4",
@@ -45,22 +46,22 @@
       "etf_adjust": false
     },
     "position": {
-      "hands": 3,
-      "volatility": 1.53,
-      "label": "3手",
+      "hands": 2,
+      "volatility": 1.52,
+      "label": "2手",
       "detail": {
-        "opp": 38.44,
-        "ma60_ratio": 1.0667,
+        "opp": 41.49,
+        "ma60_ratio": 1.0596,
         "trend": 85.0,
-        "macd_hist": 5.0101,
-        "mom": 70.0,
+        "macd_hist": -47.6909,
+        "mom": 10.0,
         "vol": 85.0,
-        "volatility": 1.53,
+        "volatility": 1.52,
         "amt_pct": null,
         "liq": 50.0,
-        "drawdown": -10.55,
+        "drawdown": -10.97,
         "draw": 50.0,
-        "score": 61.2,
+        "score": 53.27,
         "regime": "range",
         "regime_th": {
           "opp_low": 35.0,
@@ -77,18 +78,18 @@
         {
           "k": "H1",
           "name": "情绪过热",
-          "score": 70.0,
+          "score": 61.67,
           "weight": 0.26,
-          "contribution": 18.2,
+          "contribution": 16.03,
           "hit": true,
           "direction": "high"
         },
         {
           "k": "H4",
           "name": "位置偏高",
-          "score": 58.33,
+          "score": 57.54,
           "weight": 0.2,
-          "contribution": 11.67,
+          "contribution": 11.51,
           "hit": false,
           "direction": "high"
         },
@@ -104,9 +105,9 @@
         {
           "k": "H6",
           "name": "均线转弱",
-          "score": 52.29,
+          "score": 52.5,
           "weight": 0.08,
-          "contribution": 4.18,
+          "contribution": 4.2,
           "hit": false,
           "direction": "high"
         },
@@ -118,42 +119,33 @@
           "contribution": 3.97,
           "hit": false,
           "direction": "high"
-        },
-        {
-          "k": "H2",
-          "name": "量价背离",
-          "score": 23.33,
-          "weight": 0.08,
-          "contribution": 1.87,
-          "hit": false,
-          "direction": "high"
         }
       ],
       "low": [
         {
+          "k": "L1",
+          "name": "情绪冰点",
+          "score": 38.33,
+          "weight": 0.2,
+          "contribution": 7.67,
+          "hit": false,
+          "direction": "low"
+        },
+        {
           "k": "L2",
           "name": "关注点密集",
-          "score": 40.0,
+          "score": 40.42,
           "weight": 0.18,
-          "contribution": 7.2,
+          "contribution": 7.28,
           "hit": false,
           "direction": "low"
         },
         {
           "k": "L3",
           "name": "位置偏低",
-          "score": 41.67,
+          "score": 42.46,
           "weight": 0.15,
-          "contribution": 6.25,
-          "hit": false,
-          "direction": "low"
-        },
-        {
-          "k": "L1",
-          "name": "情绪冰点",
-          "score": 30.0,
-          "weight": 0.2,
-          "contribution": 6.0,
+          "contribution": 6.37,
           "hit": false,
           "direction": "low"
         },
@@ -173,7 +165,7 @@
         {
           "k": "H1",
           "name": "情绪过热",
-          "value": 70.0,
+          "value": 61.67,
           "threshold": 60,
           "unit": "分",
           "desc": "情绪过热线(RSI或综合情绪分百分位)",
@@ -183,12 +175,12 @@
         {
           "k": "H2",
           "name": "量价背离",
-          "value": 23.33,
+          "value": null,
           "threshold": 60,
           "unit": "分",
           "desc": "量价背离(缩量上涨+高位)",
           "hit": false,
-          "status": "未命中"
+          "status": "无数据"
         },
         {
           "k": "H3",
@@ -203,7 +195,7 @@
         {
           "k": "H4",
           "name": "位置偏高",
-          "value": 58.33,
+          "value": 57.54,
           "threshold": 60,
           "unit": "%",
           "desc": "1年位置分位",
@@ -223,7 +215,7 @@
         {
           "k": "H6",
           "name": "均线转弱",
-          "value": 52.29,
+          "value": 52.5,
           "threshold": 60,
           "unit": "分",
           "desc": "均线转弱(空头排列)",
@@ -255,7 +247,7 @@
         {
           "k": "L1",
           "name": "情绪冰点",
-          "value": 30.0,
+          "value": 38.33,
           "threshold": 60,
           "unit": "分",
           "desc": "情绪冰点(100-RSI百分位)",
@@ -265,7 +257,7 @@
         {
           "k": "L2",
           "name": "关注点密集",
-          "value": 40.0,
+          "value": 40.42,
           "threshold": 60,
           "unit": "分",
           "desc": "关注点密集(近10日buy信号)",
@@ -275,7 +267,7 @@
         {
           "k": "L3",
           "name": "位置偏低",
-          "value": 41.67,
+          "value": 42.46,
           "threshold": 60,
           "unit": "%",
           "desc": "1年位置低位(100-分位)",
@@ -336,14 +328,14 @@
     },
     "history_analogy": {
       "high": {
-        "cur_date": "20261217",
+        "cur_date": "20261218",
         "top_n": 3,
         "matches": [
           {
-            "date": "20261216",
+            "date": "20261217",
             "jaccard": 1.0,
-            "cosine": 0.9989,
-            "combined": 0.9995,
+            "cosine": 1.0,
+            "combined": 1.0,
             "hit_overlap": [
               "H1"
             ],
@@ -354,53 +346,53 @@
             }
           },
           {
-            "date": "20250916",
+            "date": "20250324",
             "jaccard": 1.0,
-            "cosine": 0.997,
-            "combined": 0.9985,
+            "cosine": 0.9993,
+            "combined": 0.9996,
             "hit_overlap": [
               "H1"
             ],
             "forward_returns": {
-              "ret_5d": -3.76,
-              "ret_10d": -3.68,
-              "ret_20d": -3.23
+              "ret_5d": -1.12,
+              "ret_10d": -1.14,
+              "ret_20d": -0.14
             }
           },
           {
-            "date": "20241213",
+            "date": "20241216",
             "jaccard": 1.0,
-            "cosine": 0.9958,
-            "combined": 0.9979,
+            "cosine": 0.9952,
+            "combined": 0.9976,
             "hit_overlap": [
               "H1"
             ],
             "forward_returns": {
-              "ret_5d": -2.27,
-              "ret_10d": -2.49,
-              "ret_20d": -9.37
+              "ret_5d": -2.05,
+              "ret_10d": -2.22,
+              "ret_20d": -6.56
             }
           }
         ],
         "window_days": 756,
         "stats": {
-          "avg_ret_5d": -3.01,
-          "avg_ret_10d": -3.08,
-          "avg_ret_20d": -6.3,
+          "avg_ret_5d": -1.58,
+          "avg_ret_10d": -1.68,
+          "avg_ret_20d": -3.35,
           "n_up_10d": 0,
           "n_down_10d": 2,
           "n_total_10d": 2
         }
       },
       "low": {
-        "cur_date": "20261217",
+        "cur_date": "20261218",
         "top_n": 3,
         "matches": [
           {
-            "date": "20261216",
+            "date": "20261217",
             "jaccard": 1.0,
-            "cosine": 0.9989,
-            "combined": 0.9995,
+            "cosine": 1.0,
+            "combined": 1.0,
             "hit_overlap": [
               "H1"
             ],
@@ -411,39 +403,39 @@
             }
           },
           {
-            "date": "20250916",
+            "date": "20250324",
             "jaccard": 1.0,
-            "cosine": 0.997,
-            "combined": 0.9985,
+            "cosine": 0.9993,
+            "combined": 0.9996,
             "hit_overlap": [
               "H1"
             ],
             "forward_returns": {
-              "ret_5d": -3.76,
-              "ret_10d": -3.68,
-              "ret_20d": -3.23
+              "ret_5d": -1.12,
+              "ret_10d": -1.14,
+              "ret_20d": -0.14
             }
           },
           {
-            "date": "20241213",
+            "date": "20241216",
             "jaccard": 1.0,
-            "cosine": 0.9958,
-            "combined": 0.9979,
+            "cosine": 0.9952,
+            "combined": 0.9976,
             "hit_overlap": [
               "H1"
             ],
             "forward_returns": {
-              "ret_5d": -2.27,
-              "ret_10d": -2.49,
-              "ret_20d": -9.37
+              "ret_5d": -2.05,
+              "ret_10d": -2.22,
+              "ret_20d": -6.56
             }
           }
         ],
         "window_days": 756,
         "stats": {
-          "avg_ret_5d": -3.01,
-          "avg_ret_10d": -3.08,
-          "avg_ret_20d": -6.3,
+          "avg_ret_5d": -1.58,
+          "avg_ret_10d": -1.68,
+          "avg_ret_20d": -3.35,
           "n_up_10d": 0,
           "n_down_10d": 2,
           "n_total_10d": 2
