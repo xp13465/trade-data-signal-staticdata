@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-18T22:55:00+08:00",
+ "generated_at": "2026-12-21T22:55:00+08:00",
  "source": {
   "db": "sim_trade.db",
   "db_exists": true,
@@ -1731,6 +1731,93 @@
  },
  "runs": [
   {
+   "date": "20261221",
+   "stages": [
+    {
+     "stage": "signal",
+     "ran": true,
+     "inserted": 0,
+     "ignored": 0,
+     "stats": {
+      "date": "20261221",
+      "ignored": 0,
+      "inserted": 0,
+      "rows": 0,
+      "skipped": 0,
+      "stage": "signal",
+      "superseded": 0,
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-21T22:45:00+08:00"
+    },
+    {
+     "stage": "buy_fill",
+     "ran": true,
+     "inserted": 0,
+     "ignored": null,
+     "stats": {
+      "alerts": [],
+      "confirmed_existing": 0,
+      "date": "20261221",
+      "exec_mode": "quote_at_action",
+      "fill_failed": 0,
+      "fills": 0,
+      "orders": 0,
+      "signals": 0,
+      "skipped": 0,
+      "stage": "buy_fill",
+      "superseded": 0,
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-21T09:50:00+08:00"
+    },
+    {
+     "stage": "sell_order",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "alerts": [],
+      "date": "20261221",
+      "exec_mode": "quote_at_action",
+      "fill_failed": 0,
+      "fills": 0,
+      "no_price": 0,
+      "orders": 0,
+      "positions": 0,
+      "skipped": 0,
+      "stage": "sell_order",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-21T14:55:00+08:00"
+    },
+    {
+     "stage": "settle",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "buy_backfill_failed": 0,
+      "buy_backfilled": 0,
+      "buy_confirmed": 0,
+      "buy_infeasible": 0,
+      "date": "20261221",
+      "exec_mode": "quote_at_action",
+      "no_bar": 0,
+      "sell_settled": 0,
+      "skipped": 0,
+      "stage": "settle",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-21T22:50:00+08:00"
+    }
+   ]
+  },
+  {
    "date": "20261218",
    "stages": [
     {
@@ -1901,93 +1988,6 @@
      },
      "source": "event",
      "at": "2026-12-17T22:50:00+08:00"
-    }
-   ]
-  },
-  {
-   "date": "20261216",
-   "stages": [
-    {
-     "stage": "signal",
-     "ran": true,
-     "inserted": 0,
-     "ignored": 0,
-     "stats": {
-      "date": "20261216",
-      "ignored": 0,
-      "inserted": 0,
-      "rows": 0,
-      "skipped": 0,
-      "stage": "signal",
-      "superseded": 0,
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-16T22:45:00+08:00"
-    },
-    {
-     "stage": "buy_fill",
-     "ran": true,
-     "inserted": 0,
-     "ignored": null,
-     "stats": {
-      "alerts": [],
-      "confirmed_existing": 0,
-      "date": "20261216",
-      "exec_mode": "quote_at_action",
-      "fill_failed": 0,
-      "fills": 0,
-      "orders": 0,
-      "signals": 0,
-      "skipped": 0,
-      "stage": "buy_fill",
-      "superseded": 0,
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-16T09:50:00+08:00"
-    },
-    {
-     "stage": "sell_order",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "alerts": [],
-      "date": "20261216",
-      "exec_mode": "quote_at_action",
-      "fill_failed": 0,
-      "fills": 1,
-      "no_price": 0,
-      "orders": 1,
-      "positions": 1,
-      "skipped": 0,
-      "stage": "sell_order",
-      "triggers": 1
-     },
-     "source": "event",
-     "at": "2026-12-16T14:55:00+08:00"
-    },
-    {
-     "stage": "settle",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "buy_backfill_failed": 0,
-      "buy_backfilled": 0,
-      "buy_confirmed": 0,
-      "buy_infeasible": 0,
-      "date": "20261216",
-      "exec_mode": "quote_at_action",
-      "no_bar": 0,
-      "sell_settled": 1,
-      "skipped": 0,
-      "stage": "settle",
-      "triggers": 1
-     },
-     "source": "event",
-     "at": "2026-12-16T22:50:00+08:00"
     }
    ]
   }
