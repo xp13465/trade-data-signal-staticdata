@@ -1,14 +1,71 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-22T22:55:00+08:00",
+ "generated_at": "2026-12-23T22:55:00+08:00",
  "source": {
   "db": "sim_trade.db",
   "db_exists": true,
   "status": "ok",
   "note": null
  },
- "positions": [],
+ "positions": [
+  {
+   "etf_code": "159059",
+   "etf_name": "电力ETF大成",
+   "signal_date": "20261222",
+   "exec_date": "20261223",
+   "sell_due_date": "20270106",
+   "amount": 10000.0,
+   "buy_date": "20261223",
+   "buy_price": 0.989,
+   "buy_price_kind": "intraday",
+   "buy_execution_mode": "quote_at_action",
+   "shares": 10100.0,
+   "buy_cost": 10000.0,
+   "latest_price": 0.981,
+   "latest_date": "20261223",
+   "market_value": 9908.1,
+   "profit": -81.3,
+   "profit_pct": -0.81,
+   "price_source": "etf_daily",
+   "mark_profit": null,
+   "buy_trigger_id": "1668a3650c13e0bdf42d7a408d5ab50e",
+   "buy_trigger_origin": "trigger",
+   "sell_trigger_id": null,
+   "sell_trigger_origin": null
+  }
+ ],
  "trades": [
+  {
+   "fill_id": "1c020000426cd8acb41794ce0f6f8dfd",
+   "order_id": "d83b3558972da3e59b3b979b44a70aa2",
+   "signal_id": "71d1f2ca4916e35f34afd76ca7ff2119",
+   "side": "buy",
+   "fill_date": "20261223",
+   "price_kind": "intraday",
+   "price": 0.989,
+   "fill_time": "09:50",
+   "execution_mode": "quote_at_action",
+   "price_source": "bars_json",
+   "price_time": "09:50",
+   "bar_time": "09:50",
+   "fill_rule": "recheck_bar_verified",
+   "feasibility_status": "verified",
+   "shares": 10100.0,
+   "status": "confirmed",
+   "source": "bar_snapshot",
+   "fee": -0.4994,
+   "slippage_est": 9.9889,
+   "slippage_rate": 0.001,
+   "etf_code": "159059",
+   "etf_name": "电力ETF大成",
+   "signal_date": "20261222",
+   "sell_due_date": "20270106",
+   "created_at": "2026-12-23T22:50:00+08:00",
+   "trigger_id": "1668a3650c13e0bdf42d7a408d5ab50e",
+   "trigger_status": "filled",
+   "trigger_origin": "trigger",
+   "trigger_count": 3
+  },
   {
    "fill_id": "d3f0d38c4b203b93f305652478c8ebe1",
    "order_id": "eaa2131bc5a52557572cf93161ab21f0",
@@ -593,15 +650,248 @@
   }
  ],
  "trade_meta": {
-  "shown": 12,
-  "total": 12,
+  "shown": 13,
+  "total": 13,
   "limit": 200,
   "by_price_kind": {
+   "intraday": 1,
    "close": 6,
    "open": 6
   }
  },
  "triggers": [
+  {
+   "trigger_id": "1668a3650c13e0bdf42d7a408d5ab50e",
+   "schema_version": 1,
+   "strategy": "A",
+   "business_date": "20261223",
+   "stage": "settle",
+   "action": "buy_confirm",
+   "executor": "sim",
+   "signal_id": "71d1f2ca4916e35f34afd76ca7ff2119",
+   "order_id": "d83b3558972da3e59b3b979b44a70aa2",
+   "fill_id": "1c020000426cd8acb41794ce0f6f8dfd",
+   "etf_code": "159059",
+   "etf_name": "电力ETF大成",
+   "side": "buy",
+   "action_time": "2026-12-23T09:30:00+08:00",
+   "intended_at": "2026-12-23T22:50:00+08:00",
+   "triggered_at": "2026-12-23T22:50:00+08:00",
+   "finished_at": "2026-12-23T22:50:00+08:00",
+   "latency_ms": 0,
+   "delay_ms": 0,
+   "qty": 10100.0,
+   "qty_unit": "share",
+   "price_ref": 0.989,
+   "price_kind": "intraday",
+   "amount": 10000.0,
+   "status": "filled",
+   "reason": "buy_confirmed_bar_verified",
+   "error_detail": null,
+   "signal_source": "nextday_plan.json",
+   "signal_type": "buy_aux",
+   "track_score": 79.9,
+   "executor_order_id": null,
+   "executor_fill_id": null,
+   "client_status": null,
+   "reconcile_status": null,
+   "supersedes_trigger_id": "35c280d0ae3859a296287740b239a154",
+   "note": "复核 provisional → confirmed: bar 快照独立复核 verified(价=原价)",
+   "created_at": "2026-12-23T22:50:00+08:00",
+   "trace_id": "tr-20261223-159059-buy-d83b355897",
+   "decision": {
+    "decision_date": "20261221",
+    "fade_keyset_hash": "0ac81b6cdf368bb551165d2e8ec9e31a",
+    "fade_pass": 1,
+    "k_cap": 1,
+    "k_rank": 1,
+    "mode": "a9",
+    "plan_hash": "1a2242c4c398389411b59c4add2fa1c4",
+    "plan_prev_close": 0.985,
+    "rule": "A/K1/top1",
+    "universe_pass": 1
+   },
+   "snapshot": {
+    "as_of": "2026-12-23T22:50:00+08:00",
+    "open_cost": 10000.0,
+    "open_positions": 1
+   },
+   "legacy": false
+  },
+  {
+   "trigger_id": "35c280d0ae3859a296287740b239a154",
+   "schema_version": 1,
+   "strategy": "A",
+   "business_date": "20261223",
+   "stage": "buy_fill",
+   "action": "buy",
+   "executor": "sim",
+   "signal_id": "71d1f2ca4916e35f34afd76ca7ff2119",
+   "order_id": "d83b3558972da3e59b3b979b44a70aa2",
+   "fill_id": "15d6daa6d3cb44c353b8957f5aeb434e",
+   "etf_code": "159059",
+   "etf_name": "电力ETF大成",
+   "side": "buy",
+   "action_time": "2026-12-23T09:30:00+08:00",
+   "intended_at": "2026-12-23T09:50:00+08:00",
+   "triggered_at": "2026-12-23T17:35:15+08:00",
+   "finished_at": "2026-12-23T17:35:15+08:00",
+   "latency_ms": 0,
+   "delay_ms": 27915000,
+   "qty": 10100.0,
+   "qty_unit": "share",
+   "price_ref": 0.989,
+   "price_kind": "intraday",
+   "amount": 10000.0,
+   "status": "filled",
+   "reason": "buy_fill_ok",
+   "error_detail": null,
+   "signal_source": "nextday_plan.json",
+   "signal_type": "buy_aux",
+   "track_score": 79.9,
+   "executor_order_id": "MB202612230013",
+   "executor_fill_id": null,
+   "client_status": "filled",
+   "reconcile_status": null,
+   "supersedes_trigger_id": "7ba399c80eb1b53a2961b832c50dffb2",
+   "note": "09:50 客户端成交(quote_at_action@09:50)",
+   "created_at": "2026-12-23T17:35:15+08:00",
+   "trace_id": "tr-20261223-159059-buy-d83b355897",
+   "decision": {
+    "decision_date": "20261221",
+    "fade_keyset_hash": "0ac81b6cdf368bb551165d2e8ec9e31a",
+    "fade_pass": 1,
+    "k_cap": 1,
+    "k_rank": 1,
+    "mode": "a9",
+    "plan_hash": "1a2242c4c398389411b59c4add2fa1c4",
+    "plan_prev_close": 0.985,
+    "rule": "A/K1/top1",
+    "universe_pass": 1
+   },
+   "snapshot": {
+    "as_of": "2026-12-23T17:35:15+08:00",
+    "open_cost": 10000.0,
+    "open_positions": 1
+   },
+   "legacy": false
+  },
+  {
+   "trigger_id": "7ba399c80eb1b53a2961b832c50dffb2",
+   "schema_version": 1,
+   "strategy": "A",
+   "business_date": "20261223",
+   "stage": "buy_fill",
+   "action": "buy",
+   "executor": "sim",
+   "signal_id": "71d1f2ca4916e35f34afd76ca7ff2119",
+   "order_id": "d83b3558972da3e59b3b979b44a70aa2",
+   "fill_id": null,
+   "etf_code": "159059",
+   "etf_name": "电力ETF大成",
+   "side": "buy",
+   "action_time": "2026-12-23T09:30:00+08:00",
+   "intended_at": "2026-12-23T09:50:00+08:00",
+   "triggered_at": "2026-12-23T17:31:30+08:00",
+   "finished_at": "2026-12-23T17:31:30+08:00",
+   "latency_ms": 0,
+   "delay_ms": 27690000,
+   "qty": 10100.0,
+   "qty_unit": "share",
+   "price_ref": null,
+   "price_kind": null,
+   "amount": 10000.0,
+   "status": "error",
+   "reason": "engine_data_missing",
+   "error_detail": "data_missing",
+   "signal_source": "nextday_plan.json",
+   "signal_type": "buy_aux",
+   "track_score": 79.9,
+   "executor_order_id": null,
+   "executor_fill_id": null,
+   "client_status": null,
+   "reconcile_status": null,
+   "supersedes_trigger_id": null,
+   "note": "09:50 无可成交价(engine=data_missing)",
+   "created_at": "2026-12-23T17:31:30+08:00",
+   "trace_id": "tr-20261223-159059-buy-d83b355897",
+   "decision": {
+    "decision_date": "20261221",
+    "fade_keyset_hash": "0ac81b6cdf368bb551165d2e8ec9e31a",
+    "fade_pass": 1,
+    "k_cap": 1,
+    "k_rank": 1,
+    "mode": "a9",
+    "plan_hash": "1a2242c4c398389411b59c4add2fa1c4",
+    "plan_prev_close": 0.985,
+    "rule": "A/K1/top1",
+    "universe_pass": 1
+   },
+   "snapshot": {
+    "as_of": "2026-12-23T17:31:30+08:00",
+    "open_cost": 0.0,
+    "open_positions": 0
+   },
+   "legacy": false
+  },
+  {
+   "trigger_id": "eb6c35e7c3f979a22eef7fbce64aa864",
+   "schema_version": 1,
+   "strategy": "A",
+   "business_date": "20261222",
+   "stage": "signal",
+   "action": "freeze_signal",
+   "executor": "sim",
+   "signal_id": "71d1f2ca4916e35f34afd76ca7ff2119",
+   "order_id": null,
+   "fill_id": null,
+   "etf_code": "159059",
+   "etf_name": "电力ETF大成",
+   "side": "buy",
+   "action_time": "2026-12-22T22:45:00+08:00",
+   "intended_at": "2026-12-22T22:45:00+08:00",
+   "triggered_at": "2026-12-23T17:31:16+08:00",
+   "finished_at": "2026-12-23T17:31:16+08:00",
+   "latency_ms": 0,
+   "delay_ms": 67576000,
+   "qty": null,
+   "qty_unit": "share",
+   "price_ref": 0.985,
+   "price_kind": "plan_prev_close",
+   "amount": 10000.0,
+   "status": "submitted",
+   "reason": "signal_frozen",
+   "error_detail": null,
+   "signal_source": "nextday_plan.json",
+   "signal_type": "buy_aux",
+   "track_score": 79.9,
+   "executor_order_id": null,
+   "executor_fill_id": null,
+   "client_status": null,
+   "reconcile_status": null,
+   "supersedes_trigger_id": null,
+   "note": null,
+   "created_at": "2026-12-23T17:31:16+08:00",
+   "trace_id": "tr-20261223-159059-buy-d83b355897",
+   "decision": {
+    "decision_date": "20261221",
+    "fade_keyset_hash": "0ac81b6cdf368bb551165d2e8ec9e31a",
+    "fade_pass": 1,
+    "k_cap": 1,
+    "k_rank": 1,
+    "mode": "a9",
+    "plan_hash": "1a2242c4c398389411b59c4add2fa1c4",
+    "plan_prev_close": 0.985,
+    "rule": "A/K1/top1",
+    "universe_pass": 1
+   },
+   "snapshot": {
+    "as_of": "2026-12-23T17:31:16+08:00",
+    "open_cost": 0.0,
+    "open_positions": 0
+   },
+   "legacy": false
+  },
   {
    "trigger_id": "ec91a79dc832327b523343a57d557c56",
    "schema_version": 1,
@@ -1532,17 +1822,18 @@
   }
  ],
  "trigger_meta": {
-  "shown": 16,
-  "total": 16,
+  "shown": 20,
+  "total": 20,
   "limit": 200
  },
  "trigger_stats": {
   "by_status": {
-   "filled": 15,
-   "submitted": 1
+   "error": 1,
+   "filled": 17,
+   "submitted": 2
   },
   "by_executor": {
-   "sim": 16
+   "sim": 20
   }
  },
  "summary": {
@@ -1551,8 +1842,8 @@
    "capital_from": "signal",
    "include_marks": false,
    "n": 6,
-   "n_total_signals": 6,
-   "n_open": 0,
+   "n_total_signals": 7,
+   "n_open": 1,
    "marks": 0,
    "win_rate": 50.0,
    "avg_win": 963.38,
@@ -1565,6 +1856,19 @@
    "annualized_pct": 64.91,
    "span_days": 23,
    "recent_50": [
+    {
+     "signal_date": "20261222",
+     "exec_date": "20261223",
+     "etf_code": "159059",
+     "etf_name": "电力ETF大成",
+     "closed": false,
+     "profit_calc": null,
+     "profit_real": null,
+     "buy_price_raw": 0.989,
+     "sell_price_raw": null,
+     "sell_kind": null,
+     "source": "log"
+    },
     {
      "signal_date": "20261202",
      "exec_date": "20261203",
@@ -1637,8 +1941,8 @@
    "capital_from": "signal",
    "include_marks": false,
    "n": 6,
-   "n_total_signals": 6,
-   "n_open": 0,
+   "n_total_signals": 7,
+   "n_open": 1,
    "marks": 0,
    "win_rate": 50.0,
    "avg_win": 1002.82,
@@ -1651,6 +1955,19 @@
    "annualized_pct": 65.53,
    "span_days": 23,
    "recent_50": [
+    {
+     "signal_date": "20261222",
+     "exec_date": "20261223",
+     "etf_code": "159059",
+     "etf_name": "电力ETF大成",
+     "closed": false,
+     "profit_calc": null,
+     "profit_real": null,
+     "buy_price_raw": 0.989,
+     "sell_price_raw": null,
+     "sell_kind": null,
+     "source": "log"
+    },
     {
      "signal_date": "20261202",
      "exec_date": "20261203",
@@ -1719,9 +2036,9 @@
    ]
   },
   "counts": {
-   "signals": 6,
+   "signals": 7,
    "closed": 6,
-   "open": 0,
+   "open": 1,
    "no_fill": 0
   }
  },
@@ -1731,16 +2048,112 @@
  },
  "runs": [
   {
+   "date": "20261223",
+   "stages": [
+    {
+     "stage": "signal",
+     "ran": true,
+     "inserted": 0,
+     "ignored": 0,
+     "stats": {
+      "date": "20261223",
+      "ignored": 0,
+      "inserted": 0,
+      "rows": 0,
+      "skipped": 0,
+      "stage": "signal",
+      "superseded": 0,
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-23T22:45:00+08:00"
+    },
+    {
+     "stage": "buy_fill",
+     "ran": true,
+     "inserted": 1,
+     "ignored": null,
+     "stats": {
+      "alerts": [],
+      "confirmed_existing": 0,
+      "date": "20261223",
+      "exec_mode": "quote_at_action",
+      "fill_failed": 0,
+      "fills": 1,
+      "orders": 0,
+      "signals": 1,
+      "skipped": 0,
+      "stage": "buy_fill",
+      "superseded": 0,
+      "triggers": 1
+     },
+     "source": "event",
+     "at": "2026-12-23T17:35:15+08:00"
+    },
+    {
+     "stage": "sell_order",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "alerts": [],
+      "date": "20261223",
+      "exec_mode": "quote_at_action",
+      "fill_failed": 0,
+      "fills": 0,
+      "no_price": 0,
+      "orders": 0,
+      "positions": 0,
+      "skipped": 0,
+      "stage": "sell_order",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-23T14:55:00+08:00"
+    },
+    {
+     "stage": "settle",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "buy_backfill_failed": 0,
+      "buy_backfilled": 0,
+      "buy_confirmed": 1,
+      "buy_infeasible": 0,
+      "date": "20261223",
+      "exec_mode": "quote_at_action",
+      "no_bar": 0,
+      "sell_settled": 0,
+      "skipped": 0,
+      "stage": "settle",
+      "triggers": 1
+     },
+     "source": "event",
+     "at": "2026-12-23T22:50:00+08:00"
+    }
+   ]
+  },
+  {
    "date": "20261222",
    "stages": [
     {
      "stage": "signal",
-     "ran": false,
-     "inserted": null,
-     "ignored": null,
-     "stats": null,
-     "source": null,
-     "at": null
+     "ran": true,
+     "inserted": 1,
+     "ignored": 0,
+     "stats": {
+      "date": "20261222",
+      "ignored": 0,
+      "inserted": 1,
+      "rows": 1,
+      "skipped": 0,
+      "stage": "signal",
+      "superseded": 0,
+      "triggers": 1
+     },
+     "source": "event",
+     "at": "2026-12-23T17:31:16+08:00"
     },
     {
      "stage": "buy_fill",
@@ -1892,93 +2305,6 @@
      },
      "source": "event",
      "at": "2026-12-21T22:50:00+08:00"
-    }
-   ]
-  },
-  {
-   "date": "20261218",
-   "stages": [
-    {
-     "stage": "signal",
-     "ran": true,
-     "inserted": 0,
-     "ignored": 0,
-     "stats": {
-      "date": "20261218",
-      "ignored": 0,
-      "inserted": 0,
-      "rows": 0,
-      "skipped": 0,
-      "stage": "signal",
-      "superseded": 0,
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-18T22:45:00+08:00"
-    },
-    {
-     "stage": "buy_fill",
-     "ran": true,
-     "inserted": 0,
-     "ignored": null,
-     "stats": {
-      "alerts": [],
-      "confirmed_existing": 0,
-      "date": "20261218",
-      "exec_mode": "quote_at_action",
-      "fill_failed": 0,
-      "fills": 0,
-      "orders": 0,
-      "signals": 0,
-      "skipped": 0,
-      "stage": "buy_fill",
-      "superseded": 0,
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-18T09:50:00+08:00"
-    },
-    {
-     "stage": "sell_order",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "alerts": [],
-      "date": "20261218",
-      "exec_mode": "quote_at_action",
-      "fill_failed": 0,
-      "fills": 0,
-      "no_price": 0,
-      "orders": 0,
-      "positions": 0,
-      "skipped": 0,
-      "stage": "sell_order",
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-18T14:55:00+08:00"
-    },
-    {
-     "stage": "settle",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "buy_backfill_failed": 0,
-      "buy_backfilled": 0,
-      "buy_confirmed": 0,
-      "buy_infeasible": 0,
-      "date": "20261218",
-      "exec_mode": "quote_at_action",
-      "no_bar": 0,
-      "sell_settled": 0,
-      "skipped": 0,
-      "stage": "settle",
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-18T22:50:00+08:00"
     }
    ]
   }
