@@ -360,7 +360,7 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | accum_nav/159318.json | 10945 | d2435ff7965647bfc33b238874822a35f80c260a5136c2773d8e96cc0bea4500 | `large-json/accum_nav/159318.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | accum_nav/159320.json | 4878 | aecf66a7482f1be1493c7d58a869f6bbc4ba60f8f0451d0c63184e6469d228eb | `large-json/accum_nav/159320.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | accum_nav/159321.json | 11178 | 2f30468967f767c3d86d321e820c5d79adb07424bcf5ccf1b25824bb59ff5c85 | `large-json/accum_nav/159321.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
-| accum_nav/159322.json | 11003 | 6f794abce797243a0972a2e5472dd02c5c8d26d4024e440e97d8ac246d976ca3 | `large-json/accum_nav/159322.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
+| accum_nav/159322.json | 11021 | 12ba0aaf0922949755f667941270032dd95b5468cdaa59b0f2d6729b4b73b85a | `large-json/accum_nav/159322.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | accum_nav/159323.json | 8554 | 6ffabd10a63e534cf8548089d24c228b79e0177ebd0ed0d4576d4b178dff0720 | `large-json/accum_nav/159323.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | accum_nav/159325.json | 9302 | 43b5a27349cb488999d662b8dae6c96efac8a5a2f0c6c2e18eb26ede2e188720 | `large-json/accum_nav/159325.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | accum_nav/159326.json | 4889 | 037fc76aa0b22e2d94c3a8d50fd3e354b0eb4621ff0ff2e5bf4a6bb20abe42e0 | `large-json/accum_nav/159326.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
@@ -1815,7 +1815,7 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | accum_nav/589960.json | 4885 | 3ac79b7b349959347d1afcf285c00a915f8ab37533b83c9aa8caa729b5ab95db | `large-json/accum_nav/589960.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | accum_nav/589980.json | 7146 | cdcdb7d0374aecb6d438fb27103800cfe2d5e4aaf04343e7430ef9af4dded1fb | `large-json/accum_nav/589980.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | accum_nav/589990.json | 7946 | 9e0eb2a459b1f7384a9084e78132629f96ce9db7b2e8da8152a97a024e1cc7ed | `large-json/accum_nav/589990.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
-| accum_nav_map.json | 27976222 | e0ae02e5704e661d68c91c62efe46a7733427ef66ca6a3ad5cbf8766e4a0dc75 | `large-json/accum_nav_map.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
+| accum_nav_map.json | 27976240 | 5d60f1c414a5755ad0fce05a37e3d58ca0ffd5686a2b565d7a82fc7c1b7278ad | `large-json/accum_nav_map.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | etf/158000-all.json | 7495 | 6644e9d879bb89f1bf544e8fd48212f6d47c7d893ea62667be0a6b25b44252b0 | `large-json/etf/158000-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | etf/158001-all.json | 3217 | c8d256189522b0f4bf494403713fa6619ae4814a949cf5d382ce9468f2e1903b | `large-json/etf/158001-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
 | etf/158003-all.json | 3433 | 9705cd76f008ddeb2023faf577f8ba63b95f6ea74e332cf72f1eb39d89611048 | `large-json/etf/158003-all.json.gz` | 永久(唯一副本, 不滚动删) | 2026-12-29 |
