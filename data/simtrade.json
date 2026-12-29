@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T22:55:00+08:00",
+ "generated_at": "2026-12-29T22:55:00+08:00",
  "source": {
   "db": "sim_trade.db",
   "db_exists": true,
@@ -8,6 +8,33 @@
   "note": null
  },
  "positions": [
+  {
+   "etf_code": "561410",
+   "etf_name": "光伏ETF工银",
+   "signal_date": "20261228",
+   "exec_date": "20261229",
+   "sell_due_date": "20270112",
+   "amount": 10000.0,
+   "buy_date": "20261229",
+   "buy_price": 0.706,
+   "buy_price_kind": "open",
+   "buy_execution_mode": "quote_at_action",
+   "buy_fill_rule": "backfill_etf_open",
+   "buy_feasibility_status": "unverified_no_bar",
+   "shares": 14100.0,
+   "buy_cost": 10000.0,
+   "latest_price": 0.694,
+   "latest_date": "20261229",
+   "market_value": 9785.4,
+   "profit": -169.7,
+   "profit_pct": -1.7,
+   "price_source": "etf_daily",
+   "mark_profit": null,
+   "buy_trigger_id": "9e405767db81a8c85f43d1b12f54fa0e",
+   "buy_trigger_origin": "trigger",
+   "sell_trigger_id": null,
+   "sell_trigger_origin": null
+  },
   {
    "etf_code": "159059",
    "etf_name": "电力ETF大成",
@@ -23,11 +50,11 @@
    "buy_feasibility_status": "unverified_no_bar",
    "shares": 10100.0,
    "buy_cost": 10000.0,
-   "latest_price": 0.984,
-   "latest_date": "20261228",
-   "market_value": 9938.4,
-   "profit": -10.6,
-   "profit_pct": -0.11,
+   "latest_price": 0.976,
+   "latest_date": "20261229",
+   "market_value": 9857.6,
+   "profit": -91.4,
+   "profit_pct": -0.91,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": "e576116537bde290ba4cc3e8b713a7d1",
@@ -50,11 +77,11 @@
    "buy_feasibility_status": "verified",
    "shares": 10100.0,
    "buy_cost": 10000.0,
-   "latest_price": 0.984,
-   "latest_date": "20261228",
-   "market_value": 9938.4,
-   "profit": -51.0,
-   "profit_pct": -0.51,
+   "latest_price": 0.976,
+   "latest_date": "20261229",
+   "market_value": 9857.6,
+   "profit": -131.8,
+   "profit_pct": -1.32,
    "price_source": "etf_daily",
    "mark_profit": null,
    "buy_trigger_id": "1668a3650c13e0bdf42d7a408d5ab50e",
@@ -64,6 +91,37 @@
   }
  ],
  "trades": [
+  {
+   "fill_id": "9521224756ab3a06735287da4434edc0",
+   "order_id": "08caef34ef8d64c8c505935e67405f1d",
+   "signal_id": "b84963ed1b961a227d441c9f107e089d",
+   "side": "buy",
+   "fill_date": "20261229",
+   "price_kind": "open",
+   "price": 0.706,
+   "fill_time": "22:45",
+   "execution_mode": "quote_at_action",
+   "price_source": "etf_daily_open",
+   "price_time": "09:30",
+   "bar_time": null,
+   "fill_rule": "backfill_etf_open",
+   "feasibility_status": "unverified_no_bar",
+   "shares": 14100.0,
+   "status": "confirmed",
+   "source": "etf_daily",
+   "fee": -0.4977,
+   "slippage_est": 9.9546,
+   "slippage_rate": 0.001,
+   "etf_code": "561410",
+   "etf_name": "光伏ETF工银",
+   "signal_date": "20261228",
+   "sell_due_date": "20270112",
+   "created_at": "2026-12-29T22:50:00+08:00",
+   "trigger_id": "9e405767db81a8c85f43d1b12f54fa0e",
+   "trigger_status": "filled",
+   "trigger_origin": "trigger",
+   "trigger_count": 2
+  },
   {
    "fill_id": "3d1fa6d9428a2c501677c57234291a17",
    "order_id": "2d5466e25c208988fc0c0e0d00ac94b4",
@@ -710,16 +768,190 @@
   }
  ],
  "trade_meta": {
-  "shown": 14,
-  "total": 14,
+  "shown": 15,
+  "total": 15,
   "limit": 200,
   "by_price_kind": {
-   "open": 7,
+   "open": 8,
    "intraday": 1,
    "close": 6
   }
  },
  "triggers": [
+  {
+   "trigger_id": "9e405767db81a8c85f43d1b12f54fa0e",
+   "schema_version": 1,
+   "strategy": "A",
+   "business_date": "20261229",
+   "stage": "settle",
+   "action": "buy_backfill",
+   "executor": "sim",
+   "signal_id": "b84963ed1b961a227d441c9f107e089d",
+   "order_id": "08caef34ef8d64c8c505935e67405f1d",
+   "fill_id": "9521224756ab3a06735287da4434edc0",
+   "etf_code": "561410",
+   "etf_name": "光伏ETF工银",
+   "side": "buy",
+   "action_time": "2026-12-29T09:30:00+08:00",
+   "intended_at": "2026-12-29T22:50:00+08:00",
+   "triggered_at": "2026-12-29T22:50:00+08:00",
+   "finished_at": "2026-12-29T22:50:00+08:00",
+   "latency_ms": 0,
+   "delay_ms": 0,
+   "qty": 14100.0,
+   "qty_unit": "share",
+   "price_ref": 0.706,
+   "price_kind": "open",
+   "amount": 10000.0,
+   "status": "filled",
+   "reason": "buy_backfilled",
+   "error_detail": null,
+   "signal_source": "nextday_plan.json",
+   "signal_type": "buy_aux",
+   "track_score": 93.3,
+   "executor_order_id": null,
+   "executor_fill_id": null,
+   "client_status": null,
+   "reconcile_status": null,
+   "supersedes_trigger_id": "8c9f6dee2b84d7f3e38b02dbb9a3efd2",
+   "note": "settle 漏跑补写: etf_daily 开盘价",
+   "created_at": "2026-12-29T22:50:00+08:00",
+   "trace_id": "tr-20261229-561410-buy-08caef34ef",
+   "decision": {
+    "decision_date": "20261225",
+    "fade_keyset_hash": "0ac81b6cdf368bb551165d2e8ec9e31a",
+    "fade_pass": 1,
+    "k_cap": 1,
+    "k_rank": 1,
+    "mode": "a9",
+    "plan_hash": "a183321014d0a641788d0dd7f93820bb",
+    "plan_prev_close": 0.711,
+    "rule": "A/K1/top1",
+    "universe_pass": 1
+   },
+   "snapshot": {
+    "as_of": "2026-12-29T22:50:00+08:00",
+    "open_cost": 30000.0,
+    "open_positions": 3
+   },
+   "legacy": false
+  },
+  {
+   "trigger_id": "6ac18da6c9a919832710552ff559944e",
+   "schema_version": 1,
+   "strategy": "A",
+   "business_date": "20261229",
+   "stage": "signal",
+   "action": "freeze_signal",
+   "executor": "sim",
+   "signal_id": "0a686932b8fb67ebdd490c3a1b0bdf43",
+   "order_id": null,
+   "fill_id": null,
+   "etf_code": "589190",
+   "etf_name": "科创芯片ETF华宝",
+   "side": "buy",
+   "action_time": "2026-12-29T22:45:00+08:00",
+   "intended_at": "2026-12-29T22:45:00+08:00",
+   "triggered_at": "2026-12-29T22:45:00+08:00",
+   "finished_at": "2026-12-29T22:45:00+08:00",
+   "latency_ms": 0,
+   "delay_ms": 0,
+   "qty": null,
+   "qty_unit": "share",
+   "price_ref": 0.446,
+   "price_kind": "plan_prev_close",
+   "amount": 10000.0,
+   "status": "submitted",
+   "reason": "signal_frozen",
+   "error_detail": null,
+   "signal_source": "nextday_plan.json",
+   "signal_type": "buy_aux",
+   "track_score": 99.5,
+   "executor_order_id": null,
+   "executor_fill_id": null,
+   "client_status": null,
+   "reconcile_status": null,
+   "supersedes_trigger_id": null,
+   "note": null,
+   "created_at": "2026-12-29T22:45:00+08:00",
+   "trace_id": "tr-20261230-589190-buy-ddd875a5a9",
+   "decision": {
+    "decision_date": "20261228",
+    "fade_keyset_hash": "0ac81b6cdf368bb551165d2e8ec9e31a",
+    "fade_pass": 1,
+    "k_cap": 1,
+    "k_rank": 1,
+    "mode": "a9",
+    "plan_hash": "9b3d6118c7c0b14aa73413a68254093b",
+    "plan_prev_close": 0.446,
+    "rule": "A/K1/top1",
+    "universe_pass": 1
+   },
+   "snapshot": {
+    "as_of": "2026-12-29T22:45:00+08:00",
+    "open_cost": 20000.0,
+    "open_positions": 2
+   },
+   "legacy": false
+  },
+  {
+   "trigger_id": "8c9f6dee2b84d7f3e38b02dbb9a3efd2",
+   "schema_version": 1,
+   "strategy": "A",
+   "business_date": "20261229",
+   "stage": "buy_fill",
+   "action": "buy",
+   "executor": "sim",
+   "signal_id": "b84963ed1b961a227d441c9f107e089d",
+   "order_id": "08caef34ef8d64c8c505935e67405f1d",
+   "fill_id": null,
+   "etf_code": "561410",
+   "etf_name": "光伏ETF工银",
+   "side": "buy",
+   "action_time": "2026-12-29T09:30:00+08:00",
+   "intended_at": "2026-12-29T09:50:00+08:00",
+   "triggered_at": "2026-12-29T09:50:00+08:00",
+   "finished_at": "2026-12-29T09:50:00+08:00",
+   "latency_ms": 0,
+   "delay_ms": 0,
+   "qty": 14000.0,
+   "qty_unit": "share",
+   "price_ref": null,
+   "price_kind": null,
+   "amount": 10000.0,
+   "status": "error",
+   "reason": "engine_data_missing",
+   "error_detail": "data_missing",
+   "signal_source": "nextday_plan.json",
+   "signal_type": "buy_aux",
+   "track_score": 93.3,
+   "executor_order_id": null,
+   "executor_fill_id": null,
+   "client_status": null,
+   "reconcile_status": null,
+   "supersedes_trigger_id": null,
+   "note": "09:50 无可成交价(engine=data_missing)",
+   "created_at": "2026-12-29T09:50:00+08:00",
+   "trace_id": "tr-20261229-561410-buy-08caef34ef",
+   "decision": {
+    "decision_date": "20261225",
+    "fade_keyset_hash": "0ac81b6cdf368bb551165d2e8ec9e31a",
+    "fade_pass": 1,
+    "k_cap": 1,
+    "k_rank": 1,
+    "mode": "a9",
+    "plan_hash": "a183321014d0a641788d0dd7f93820bb",
+    "plan_prev_close": 0.711,
+    "rule": "A/K1/top1",
+    "universe_pass": 1
+   },
+   "snapshot": {
+    "as_of": "2026-12-29T09:50:00+08:00",
+    "open_cost": 20000.0,
+    "open_positions": 2
+   },
+   "legacy": false
+  },
   {
    "trigger_id": "4544bb25e33e9314148ca0f8219c7a4a",
    "schema_version": 1,
@@ -2114,18 +2346,18 @@
   }
  ],
  "trigger_meta": {
-  "shown": 24,
-  "total": 24,
+  "shown": 27,
+  "total": 27,
   "limit": 200
  },
  "trigger_stats": {
   "by_status": {
-   "error": 2,
-   "filled": 18,
-   "submitted": 4
+   "error": 3,
+   "filled": 19,
+   "submitted": 5
   },
   "by_executor": {
-   "sim": 24
+   "sim": 27
   }
  },
  "summary": {
@@ -2134,8 +2366,8 @@
    "capital_from": "signal",
    "include_marks": false,
    "n": 6,
-   "n_total_signals": 9,
-   "n_open": 3,
+   "n_total_signals": 10,
+   "n_open": 4,
    "marks": 0,
    "win_rate": 50.0,
    "avg_win": 963.38,
@@ -2149,6 +2381,19 @@
    "span_days": 23,
    "recent_50": [
     {
+     "signal_date": "20261229",
+     "exec_date": "20261230",
+     "etf_code": "589190",
+     "etf_name": "科创芯片ETF华宝",
+     "closed": false,
+     "profit_calc": null,
+     "profit_real": null,
+     "buy_price_raw": null,
+     "sell_price_raw": null,
+     "sell_kind": null,
+     "source": "log"
+    },
+    {
      "signal_date": "20261228",
      "exec_date": "20261229",
      "etf_code": "561410",
@@ -2156,7 +2401,7 @@
      "closed": false,
      "profit_calc": null,
      "profit_real": null,
-     "buy_price_raw": null,
+     "buy_price_raw": 0.706,
      "sell_price_raw": null,
      "sell_kind": null,
      "source": "log"
@@ -2259,8 +2504,8 @@
    "capital_from": "signal",
    "include_marks": false,
    "n": 6,
-   "n_total_signals": 9,
-   "n_open": 3,
+   "n_total_signals": 10,
+   "n_open": 4,
    "marks": 0,
    "win_rate": 50.0,
    "avg_win": 1002.82,
@@ -2274,6 +2519,19 @@
    "span_days": 23,
    "recent_50": [
     {
+     "signal_date": "20261229",
+     "exec_date": "20261230",
+     "etf_code": "589190",
+     "etf_name": "科创芯片ETF华宝",
+     "closed": false,
+     "profit_calc": null,
+     "profit_real": null,
+     "buy_price_raw": null,
+     "sell_price_raw": null,
+     "sell_kind": null,
+     "source": "log"
+    },
+    {
      "signal_date": "20261228",
      "exec_date": "20261229",
      "etf_code": "561410",
@@ -2281,7 +2539,7 @@
      "closed": false,
      "profit_calc": null,
      "profit_real": null,
-     "buy_price_raw": null,
+     "buy_price_raw": 0.706,
      "sell_price_raw": null,
      "sell_kind": null,
      "source": "log"
@@ -2380,9 +2638,9 @@
    ]
   },
   "counts": {
-   "signals": 9,
+   "signals": 10,
    "closed": 6,
-   "open": 2,
+   "open": 3,
    "no_fill": 1
   }
  },
@@ -2391,6 +2649,106 @@
   "reason": "未配置回填对照库(--backfill-db)"
  },
  "runs": [
+  {
+   "date": "20261229",
+   "stages": [
+    {
+     "stage": "signal",
+     "ran": true,
+     "inserted": 1,
+     "ignored": 0,
+     "stats": {
+      "date": "20261229",
+      "ignored": 0,
+      "inserted": 1,
+      "rows": 1,
+      "skipped": 0,
+      "stage": "signal",
+      "superseded": 0,
+      "triggers": 1
+     },
+     "source": "event",
+     "at": "2026-12-29T22:45:00+08:00"
+    },
+    {
+     "stage": "buy_fill",
+     "ran": true,
+     "inserted": 1,
+     "ignored": null,
+     "stats": {
+      "alerts": [
+       {
+        "dedup_key": "exec_price_unavailable_20261229_561410",
+        "dry_run": false,
+        "kind": "price_unavailable",
+        "rc": null,
+        "skipped": true
+       }
+      ],
+      "catchup_already": 0,
+      "catchup_inserted": 0,
+      "catchup_skipped_window": 0,
+      "confirmed_existing": 0,
+      "date": "20261229",
+      "duplicate_skipped": 0,
+      "exec_mode": "quote_at_action",
+      "fill_failed": 1,
+      "fills": 0,
+      "orders": 1,
+      "signals": 1,
+      "skipped": 0,
+      "stage": "buy_fill",
+      "superseded": 0,
+      "triggers": 1
+     },
+     "source": "event",
+     "at": "2026-12-29T09:50:00+08:00"
+    },
+    {
+     "stage": "sell_order",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "alerts": [],
+      "date": "20261229",
+      "exec_mode": "quote_at_action",
+      "fill_failed": 0,
+      "fills": 0,
+      "no_price": 0,
+      "orders": 0,
+      "positions": 0,
+      "skipped": 0,
+      "stage": "sell_order",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2026-12-29T14:55:00+08:00"
+    },
+    {
+     "stage": "settle",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "buy_backfill_failed": 0,
+      "buy_backfilled": 1,
+      "buy_confirmed": 0,
+      "buy_infeasible": 0,
+      "date": "20261229",
+      "duplicate_skipped": 0,
+      "exec_mode": "quote_at_action",
+      "no_bar": 0,
+      "sell_settled": 0,
+      "skipped": 0,
+      "stage": "settle",
+      "triggers": 1
+     },
+     "source": "event",
+     "at": "2026-12-29T22:50:00+08:00"
+    }
+   ]
+  },
   {
    "date": "20261228",
    "stages": [
@@ -2575,93 +2933,6 @@
      },
      "source": "event",
      "at": "2026-12-25T22:50:00+08:00"
-    }
-   ]
-  },
-  {
-   "date": "20261224",
-   "stages": [
-    {
-     "stage": "signal",
-     "ran": true,
-     "inserted": 1,
-     "ignored": 0,
-     "stats": {
-      "date": "20261224",
-      "ignored": 0,
-      "inserted": 1,
-      "rows": 1,
-      "skipped": 0,
-      "stage": "signal",
-      "superseded": 0,
-      "triggers": 1
-     },
-     "source": "event",
-     "at": "2026-12-24T22:45:00+08:00"
-    },
-    {
-     "stage": "buy_fill",
-     "ran": true,
-     "inserted": 0,
-     "ignored": null,
-     "stats": {
-      "alerts": [],
-      "confirmed_existing": 0,
-      "date": "20261224",
-      "exec_mode": "quote_at_action",
-      "fill_failed": 0,
-      "fills": 0,
-      "orders": 0,
-      "signals": 0,
-      "skipped": 0,
-      "stage": "buy_fill",
-      "superseded": 0,
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-24T09:50:00+08:00"
-    },
-    {
-     "stage": "sell_order",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "alerts": [],
-      "date": "20261224",
-      "exec_mode": "quote_at_action",
-      "fill_failed": 0,
-      "fills": 0,
-      "no_price": 0,
-      "orders": 0,
-      "positions": 0,
-      "skipped": 0,
-      "stage": "sell_order",
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-24T14:55:00+08:00"
-    },
-    {
-     "stage": "settle",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "buy_backfill_failed": 0,
-      "buy_backfilled": 0,
-      "buy_confirmed": 0,
-      "buy_infeasible": 0,
-      "date": "20261224",
-      "exec_mode": "quote_at_action",
-      "no_bar": 0,
-      "sell_settled": 0,
-      "skipped": 0,
-      "stage": "settle",
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-24T22:50:00+08:00"
     }
    ]
   }
