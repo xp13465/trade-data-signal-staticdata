@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T22:55:00+08:00",
+ "generated_at": "2027-01-01T22:55:00+08:00",
  "source": {
   "db": "sim_trade.db",
   "db_exists": true,
@@ -3166,6 +3166,89 @@
  },
  "runs": [
   {
+   "date": "20270101",
+   "stages": [
+    {
+     "stage": "signal",
+     "ran": false,
+     "inserted": null,
+     "ignored": null,
+     "stats": null,
+     "source": null,
+     "at": null
+    },
+    {
+     "stage": "buy_fill",
+     "ran": true,
+     "inserted": 0,
+     "ignored": null,
+     "stats": {
+      "alerts": [],
+      "catchup_already": 0,
+      "catchup_inserted": 0,
+      "catchup_skipped_window": 0,
+      "confirmed_existing": 0,
+      "date": "20270101",
+      "duplicate_skipped": 0,
+      "exec_mode": "quote_at_action",
+      "fill_failed": 0,
+      "fills": 0,
+      "orders": 0,
+      "signals": 0,
+      "skipped": 0,
+      "stage": "buy_fill",
+      "superseded": 0,
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2027-01-01T09:50:00+08:00"
+    },
+    {
+     "stage": "sell_order",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "alerts": [],
+      "date": "20270101",
+      "exec_mode": "quote_at_action",
+      "fill_failed": 0,
+      "fills": 0,
+      "no_price": 0,
+      "orders": 0,
+      "positions": 0,
+      "skipped": 0,
+      "stage": "sell_order",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2027-01-01T14:55:00+08:00"
+    },
+    {
+     "stage": "settle",
+     "ran": true,
+     "inserted": null,
+     "ignored": null,
+     "stats": {
+      "buy_backfill_failed": 0,
+      "buy_backfilled": 0,
+      "buy_confirmed": 0,
+      "buy_infeasible": 0,
+      "date": "20270101",
+      "duplicate_skipped": 0,
+      "exec_mode": "quote_at_action",
+      "no_bar": 0,
+      "sell_settled": 0,
+      "skipped": 0,
+      "stage": "settle",
+      "triggers": 0
+     },
+     "source": "event",
+     "at": "2027-01-01T22:50:00+08:00"
+    }
+   ]
+  },
+  {
    "date": "20261231",
    "stages": [
     {
@@ -3346,106 +3429,6 @@
      },
      "source": "event",
      "at": "2026-12-30T22:50:00+08:00"
-    }
-   ]
-  },
-  {
-   "date": "20261229",
-   "stages": [
-    {
-     "stage": "signal",
-     "ran": true,
-     "inserted": 1,
-     "ignored": 0,
-     "stats": {
-      "date": "20261229",
-      "ignored": 0,
-      "inserted": 1,
-      "rows": 1,
-      "skipped": 0,
-      "stage": "signal",
-      "superseded": 0,
-      "triggers": 1
-     },
-     "source": "event",
-     "at": "2026-12-29T22:45:00+08:00"
-    },
-    {
-     "stage": "buy_fill",
-     "ran": true,
-     "inserted": 1,
-     "ignored": null,
-     "stats": {
-      "alerts": [
-       {
-        "dedup_key": "exec_price_unavailable_20261229_561410",
-        "dry_run": false,
-        "kind": "price_unavailable",
-        "rc": null,
-        "skipped": true
-       }
-      ],
-      "catchup_already": 0,
-      "catchup_inserted": 0,
-      "catchup_skipped_window": 0,
-      "confirmed_existing": 0,
-      "date": "20261229",
-      "duplicate_skipped": 0,
-      "exec_mode": "quote_at_action",
-      "fill_failed": 1,
-      "fills": 0,
-      "orders": 1,
-      "signals": 1,
-      "skipped": 0,
-      "stage": "buy_fill",
-      "superseded": 0,
-      "triggers": 1
-     },
-     "source": "event",
-     "at": "2026-12-29T09:50:00+08:00"
-    },
-    {
-     "stage": "sell_order",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "alerts": [],
-      "date": "20261229",
-      "exec_mode": "quote_at_action",
-      "fill_failed": 0,
-      "fills": 0,
-      "no_price": 0,
-      "orders": 0,
-      "positions": 0,
-      "skipped": 0,
-      "stage": "sell_order",
-      "triggers": 0
-     },
-     "source": "event",
-     "at": "2026-12-29T14:55:00+08:00"
-    },
-    {
-     "stage": "settle",
-     "ran": true,
-     "inserted": null,
-     "ignored": null,
-     "stats": {
-      "buy_backfill_failed": 0,
-      "buy_backfilled": 1,
-      "buy_confirmed": 0,
-      "buy_infeasible": 0,
-      "date": "20261229",
-      "duplicate_skipped": 0,
-      "exec_mode": "quote_at_action",
-      "no_bar": 0,
-      "sell_settled": 0,
-      "skipped": 0,
-      "stage": "settle",
-      "triggers": 1
-     },
-     "source": "event",
-     "at": "2026-12-29T22:50:00+08:00"
     }
    ]
   }
