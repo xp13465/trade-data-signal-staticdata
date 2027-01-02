@@ -3784,8 +3784,8 @@ staticdata 备份仓库 7 个 >20MB JSON(共 ~319MB)已移出 git 跟踪(备份�
 | index/thsc_309119-all.json | 122078 | f3fec8fa1a6fc934400de0028e24db9656c1c704b80a349d2c019c26cddffc0d | `large-json/index/thsc_309119-all.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
 | index/thsc_309128-all.json | 112513 | 385c02b07b8badaca96bc863da0cf77bac45c994a94cb482987b24db4c92acc2 | `large-json/index/thsc_309128-all.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
 | index/us_dji-all.json | 762240 | 79c0132cbcadf994e3191ec20f1d2e28ce57a09425daa31761a8488b17cd84de | `large-json/index/us_dji-all.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
-| index/us_ixic-all.json | 763047 | 78abf869815a9c3791415240145facb5c572ead4a9a6c454a03260d2f0d155ea | `large-json/index/us_ixic-all.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
-| index/us_ndx-all.json | 569492 | e92dae217524c313f285acfbcea07dba266ba675ac22442b8b9d9efa878b7f15 | `large-json/index/us_ndx-all.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
+| index/us_ixic-all.json | 763047 | e8f24e6e1ca627d4078e968724f8688505d1518b341045f8cd1b3255c94c8d8a | `large-json/index/us_ixic-all.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
+| index/us_ndx-all.json | 569492 | c487bff6a022584960f052584fd1fa201b4102f338820b127ea9c1a8a247c453 | `large-json/index/us_ndx-all.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
 | index/us_spx-all.json | 746786 | 207537e89b182bd6c9cbcda5b5553825ad0fd636950671d0867b98b089a082a1 | `large-json/index/us_spx-all.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
 | lab/lab_backtest.json | 65524 | df104e4e0bc7b534e3f05c6f085388f1e7c27d9f8b4a1669819f521fb3081ea9 | `large-json/lab/lab_backtest.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
 | lab/lab_backtest_bj50.json | 26297 | 0f801ac06d672852352879f13f29cb452db0f33e9a23fe977a41e4d4c2d9c037 | `large-json/lab/lab_backtest_bj50.json.gz` | 永久(唯一副本, 不滚动删) | 2027-01-02 |
